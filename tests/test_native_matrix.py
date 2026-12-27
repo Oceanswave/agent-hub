@@ -10,6 +10,7 @@ import pytest
 from fastmcp import Client, FastMCP
 
 from agenthub.local import create_server
+from agenthub.native_ready import marker
 from agenthub.storage import write_json
 
 CLIENTS = ["Codex", "Antigravity", "Claude Code", "Claude Desktop", "Grok Bot"]
@@ -33,7 +34,8 @@ async def invoke(client, action, **params):
 
 
 @pytest.mark.asyncio
-async def test_every_direction_with_owner_tool_call(local):
+@pytest.mark.parametrize("direct", [True, False])
+async def test_every_direction_with_owner_tool_call(local, direct):
     local.watch = False
     calls = []
     clients = {}
@@ -63,17 +65,29 @@ async def test_every_direction_with_owner_tool_call(local):
             caller = clients[sender]
             host = clients[owner]
             question = secrets.token_hex(16)
+            if direct:
+                inbox = asyncio.create_task(invoke(host, "listen", sender=sender))
+                path = marker(local.state, sender, owner)
+                async with asyncio.timeout(6):
+                    while not path.exists():  # noqa: ASYNC110 - a file shared across process boundaries
+                        await asyncio.sleep(0.01)
             job = await invoke(
                 caller,
-                "request",
+                "call" if direct else "request",
                 owner=owner,
                 connector="connector:" + names[owner],
                 method="read_sample",
                 arguments={"question": question},
             )
-            letter = re.search(r'ticket="([a-f0-9]{48})"', job["review_prompt"])[1]
             assert question not in str(job)
-            instruction = await invoke(host, "receive", ticket=letter)
+            if direct:
+                assert "review_prompt" not in job
+                instruction = await inbox
+                letter = instruction["ticket"]
+                assert letter not in str(job)
+            else:
+                letter = re.search(r'ticket="([a-f0-9]{48})"', job["review_prompt"])[1]
+                instruction = await invoke(host, "receive", ticket=letter)
             assert (instruction["sender"], instruction["owner"]) == (sender, owner)
             assert instruction["method"] == "read_sample" and instruction[
                 "arguments"

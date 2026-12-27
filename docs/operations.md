@@ -24,6 +24,8 @@ Agent A ◄── one-time reply ─── Agent B ◄── approved response �
 
 The HTTP process and the local index share no filesystem by design. An operator selects the specific files to publish. Installing a local skill or server does not change the anonymous catalog. [Private requests](private-calls.md) stay between local agent sessions and do not use any HTTP endpoint.
 
+For direct calls, reconnect the local processes after an upgrade. A waiting session accepts one request from a selected sender. Its private directory contains a temporary numeric marker and a lock. The marker is removed after pickup or timeout. An unlocked marker cannot authorize delivery. The optional Mac launcher runs under the requesting user. A dialog or a successful launch alone cannot establish pickup. Only the owner's `claimed` state means it received the arguments. Keep the original requester connected until a terminal response arrives.
+
 ## Publish a shared release
 
 Run from an installed checkout or use the standalone CLI. These examples assume `.venv/bin` is on the command path. The registry deliberately lists every public skill folder, additional file and provider method. Use only content that every reader may see. See [the demo registry](../examples/registry.toml).

@@ -7,7 +7,7 @@ import re
 from dataclasses import dataclass
 
 from .sources import EXCLUDED, discover, label_ok, slug
-from .storage import SECRET, digest, valid_name
+from .storage import SECRET, digest, stamp, valid_name
 
 # Different inventory sources sometimes describe one interactive client.
 ALIASES = {
@@ -104,9 +104,9 @@ def annotate(row, data, sender):
     if owners:
         data["request_via"] = owners
         data["execution"] = (
-            "Use native_tool(action=request, connector=this id, owner=one request_via app, "
-            "method=exact name, arguments={...}). The owner must run it under its own permissions. "
-            "No method list? Use action=describe first. A pending request is not a result."
+            "Use native_tool(action=call, connector=this id, owner=one request_via app, "
+            "method=exact name, arguments={...}, wait_seconds=10). The owner checks its own permissions. "
+            "No method list? Use action=describe with wait_seconds=10. While pending or claimed, use action=result with the same ticket."
         )
     else:
         data["execution"] = (
@@ -124,6 +124,43 @@ class Target:
     describe: bool = False
 
 
+def current_route(live, connector):
+    """Rebuild routing metadata at each boundary, without walking unrelated skill files."""
+
+    def selected(rows):
+        return next((r for r in rows if r["id"] == connector), None)
+
+    if getattr(live, "scoped", False) or hasattr(live, "native_connectors"):
+        check = live.health()
+        before = stamp(live.target)
+        if before and check.get("ok") and check.get("target") == list(before):
+            data = live.read()
+            row = selected(data.get("cards", ()))
+            if row and check.get("inputs") == data.get("inputs"):
+                if hasattr(live, "native_connectors"):
+                    plan, rows = live.native_connectors(data)
+                else:
+                    from .catalog import connector_cards
+
+                    plan = discover(live.settings)
+                    rows = connector_cards(plan)
+                if (
+                    selected(rows) == row
+                    and stamp(live.target) == before
+                    and live.health().get("ok")
+                ):
+                    return row, plan
+
+    # Unknown adapters and changed, unhealthy or unpopulated indexes must
+    # reconcile first. Do not reuse the previous search fallback for a call.
+    live.refresh(wait=True)
+    check = live.health()
+    data = live.read()
+    if not check.get("ok") or not data or check.get("inputs") != data.get("inputs"):
+        raise ValueError("Unhealthy source")
+    return selected(data["cards"]), discover(live.settings)
+
+
 def resolve(live, target):
     """Refresh without the debounce shortcut. Never dispatch from fallback or stale data."""
     if (
@@ -138,12 +175,7 @@ def resolve(live, target):
         or (target.describe and target.method)
     ):
         raise ValueError("Invalid target")
-    live.refresh(wait=True)
-    check = live.health()
-    data = live.read()
-    if not check.get("ok") or not data or check.get("inputs") != data.get("inputs"):
-        raise ValueError("Unhealthy source")
-    row = next((r for r in data["cards"] if r["id"] == target.connector), None)
+    row, plan = current_route(live, target.connector)
     if not row:
         raise ValueError("No such connector")
     sources = available(row).get(target.owner)
@@ -152,7 +184,6 @@ def resolve(live, target):
     key = target.connector.removeprefix("connector:")
     if key in live.settings.ignore or key in EXCLUDED:
         raise ValueError("Private selection")
-    plan = discover(live.settings)
     visible = sources | {target.owner}
     if any(a in live.settings.hidden for a in visible):
         raise ValueError("Excluded source")
