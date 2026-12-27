@@ -17,9 +17,12 @@ HTTP agents ──────────────────────�
                                        │
                                    Deno worker
                                   network = none
+
+Agent A ── private request ──► Agent B ── native approval ──► B's MCP
+Agent A ◄── one-time reply ─── Agent B ◄── approved response ────┘
 ```
 
-The HTTP process and the local index share no filesystem by design. An operator selects the specific files to publish. Installing a local skill or server does not change the anonymous catalog.
+The HTTP process and the local index share no filesystem by design. An operator selects the specific files to publish. Installing a local skill or server does not change the anonymous catalog. [Private requests](private-calls.md) stay between local agent sessions and do not use any HTTP endpoint.
 
 ## Publish a shared release
 

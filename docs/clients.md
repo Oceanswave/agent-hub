@@ -21,6 +21,8 @@ Agent Hub does not rewrite or uninstall any existing server. If another server a
 
 For the HTTP catalog alone, open the dashboard and select **Connect an agent**. Use the Streamable HTTP endpoint shown. Native clients vary by release, so check the active configuration path in the client. The [Grok Bot MCP overview](https://docs.grok.com/grok-bot/mcp) describes its cloud transport and authentication constraints.
 
+For [private cross-client requests](private-calls.md), each agent should use its own exact client label and the same trusted state directory. Use a fresh session after upgrading. On a Mac, add `--mac-review` to `connect` when generating a registration to enable interactive launch on request. Existing registrations can append the flag to `serve`. Clients without this flag exchange a one-use review prompt.
+
 ## Source selection
 
 `agent-hub init` creates `~/.config/agent-hub/settings.toml` only when absent. A configuration file is optional. Pass `--config PATH` **before** the subcommand for a separate view. The environment also accepts `AGENT_HUB_CONFIG` and `AGENT_HUB_HOME` for the settings file and state directory. Use a different private state directory for different views. Relative paths are resolved beside the settings file. Restart connected clients after changing Agent Hub settings. Changes inside an already configured agent source are automatic.

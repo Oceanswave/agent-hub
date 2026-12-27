@@ -25,7 +25,7 @@ def parser():
         type=Path,
         help="Local settings TOML. Defaults to ~/.config/agent-hub/settings.toml",
     )
-    p.add_argument("--version", action="version", version="%(prog)s 0.1.1")
+    p.add_argument("--version", action="version", version="%(prog)s 0.2.0")
     commands = p.add_subparsers(dest="command", required=True)
     commands.add_parser(
         "init", help="Create local settings without replacing an existing file"
@@ -53,6 +53,12 @@ def parser():
             default="Local",
             help="Client label such as Codex or Claude Code",
         )
+        if name in {"connect", "serve"}:
+            c.add_argument(
+                "--mac-review",
+                action="store_true",
+                help="Enable interactive owner review on a trusted Mac",
+            )
         if name == "connect":
             c.add_argument(
                 "--format",
@@ -179,6 +185,8 @@ def registration(args):
     if args.config:
         options.extend(["--config", str(args.config.expanduser().absolute())])
     options.extend(["serve", "--client", args.client])
+    if args.mac_review:
+        options.append("--mac-review")
     entry = {"command": command, "args": options}
     if args.format == "toml":
         return (
@@ -262,7 +270,14 @@ def run(args):
         if mode == "serve":
             from .local import create_server
 
-            create_server(config, args.client).run(transport="stdio", show_banner=False)
+            presenter = None
+            if args.mac_review:
+                from .native_mac import present
+
+                presenter = present
+            create_server(config, args.client, presenter=presenter).run(
+                transport="stdio", show_banner=False
+            )
             return None
         return asyncio.run(query(config, args))
     if mode in {"plan", "publish", "review", "rollback", "history"}:
