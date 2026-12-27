@@ -25,7 +25,7 @@ def parser():
         type=Path,
         help="Local settings TOML. Defaults to ~/.config/agent-hub/settings.toml",
     )
-    p.add_argument("--version", action="version", version="%(prog)s 0.1.0")
+    p.add_argument("--version", action="version", version="%(prog)s 0.1.1")
     commands = p.add_subparsers(dest="command", required=True)
     commands.add_parser(
         "init", help="Create local settings without replacing an existing file"
