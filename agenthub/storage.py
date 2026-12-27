@@ -104,9 +104,18 @@ def read_bytes(path: Path, size=MAX_CONFIG, *, private=False):
 
 def private_json(path: Path, default=None):
     try:
-        return json.loads(read_bytes(path, MAX_INDEX, private=True))
+        return json.loads(
+            read_bytes(path, MAX_INDEX, private=True), object_pairs_hook=unique_object
+        )
     except FileNotFoundError:
         return default
+
+
+def unique_object(pairs):
+    result = dict(pairs)
+    if len(result) != len(pairs):
+        raise ValueError("Duplicate object key")
+    return result
 
 
 def config(path: Path):
@@ -116,7 +125,7 @@ def config(path: Path):
     if path.suffix == ".toml":
         return tomllib.loads(raw)
     try:
-        return json.loads(raw)
+        return json.loads(raw, object_pairs_hook=unique_object)
     except json.JSONDecodeError:
         if path.suffix in {".jsonc", ".json5"} or path.name in {
             "mcp.json",
@@ -203,14 +212,10 @@ def relative_member(name):
     )
 
 
-def read_member(root: Path, name: str, *, binary=False):
+def read_regular_member(root: Path, name: str):
     """Open each segment relative to a verified directory, without following links."""
     if not relative_member(name) or root.resolve(strict=True) != root:
         raise ValueError("Invalid member")
-    if any(PRIVATE_NAMES.search(p) for p in name.split("/")):
-        raise ValueError("Private filename")
-    if Path(name).suffix.lower() not in (TEXT | ({".png"} if binary else set())):
-        raise ValueError("Unsupported member")
     flags = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW
     current = os.open(root, flags)
     try:
@@ -236,6 +241,15 @@ def read_member(root: Path, name: str, *, binary=False):
                 raise ValueError("Unstable file")
     finally:
         os.close(current)
+    return data
+
+
+def read_member(root: Path, name: str, *, binary=False):
+    if any(PRIVATE_NAMES.search(p) for p in name.split("/")):
+        raise ValueError("Private filename")
+    if Path(name).suffix.lower() not in (TEXT | ({".png"} if binary else set())):
+        raise ValueError("Unsupported member")
+    data = read_regular_member(root, name)
     if SECRET.search(data):
         raise ValueError("Sensitive example")
     if not (binary and name.endswith(".png") and data.startswith(b"\x89PNG\r\n\x1a\n")):

@@ -109,12 +109,12 @@ class Library:
             self.update_public(private_json(self.meta, EMPTY) if self.origin else EMPTY)
         except (KeyError, ValueError, TypeError, OSError):
             self.update_public(EMPTY)
-        if self.live.target.exists():
+        if self.live.target.exists() and self.live.read():
             self.update_local()
 
     def update_local(self):
-        current = stamp(self.live.target)
-        if current and current == self.stamp:
+        current = (stamp(self.live.target), self.live.settings.view())
+        if current[0] and current == self.stamp:
             return
         body = self.live.read()
         if "cards" not in body:

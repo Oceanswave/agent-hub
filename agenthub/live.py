@@ -147,7 +147,17 @@ def inventory(plan: Plan, *, extra=None, link_roots=()):
         "packages": [
             (str(x.path), sorted(x.labels), x.restricted, x.signature) for x in packages
         ],
-        "servers": sorted(plan.connectors, key=digest),
+        # Selected names are already in the registration digest. Keep that
+        # identity stable as readers add support for additional selectors.
+        "servers": sorted(
+            (
+                dict(r, methods=[])
+                if r["origin"] in {"settings", "plugin", "project"}
+                else r
+                for r in plan.connectors
+            ),
+            key=digest,
+        ),
         "routes": plan.routed,
         "registrations": sorted(plan.signatures.items()),
     }
@@ -192,6 +202,7 @@ class LiveIndex:
         self.target = target or self.dir / "index.json"
         self.checkpoint = self.dir / "check.json"
         self.prepare = prepare or self._prepare
+        self.scoped = prepare is None
         self.compile_index = compile_index or self._build
         self.after = after
         self.watched = set()
@@ -210,10 +221,16 @@ class LiveIndex:
         return compile_index(self.settings, inputs, previous)
 
     def health(self):
-        return private_json(self.checkpoint, {})
+        return self.selected(self.checkpoint)
 
     def read(self):
-        return private_json(self.target, {})
+        return self.selected(self.target)
+
+    def selected(self, file):
+        data = private_json(file, {})
+        if self.scoped and data.get("view") != self.settings.view():
+            return {}
+        return data
 
     def refresh(self, *, force=False, wait=True, scheduled=False):
         with exclusive(
@@ -245,6 +262,8 @@ class LiveIndex:
                     "inputs": inputs.fingerprint,
                     "ok": True,
                 }
+                if self.scoped:
+                    state["view"] = self.settings.view()
                 if changed:
                     previous = self.read()
                     report = self.compile_index(inputs, previous)
@@ -255,6 +274,8 @@ class LiveIndex:
                     report["generation"] = int(previous.get("generation", 0)) + 1
                     report["changes"] = changes(previous, report)
                     report["inputs"] = inputs.fingerprint
+                    if self.scoped:
+                        report["view"] = state["view"]
                     write_json(self.target, report)
                     if self.after is not None:
                         self.after(report)
@@ -272,8 +293,10 @@ class LiveIndex:
                     "checked_at": time.time(),
                     "failure": type(error).__name__,
                 }
+                if self.scoped:
+                    state["view"] = self.settings.view()
                 write_json(self.checkpoint, state)
-                if not self.target.is_file():
+                if not self.target.is_file() or not self.read():
                     raise RuntimeError(
                         "Initial scan failed. Check file formats and source permissions."
                     ) from None

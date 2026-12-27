@@ -57,9 +57,11 @@ The default reader looks for immediate subfolders containing `SKILL.md`. It inde
 
 ## Discovery and refresh
 
+Selected tool names in [Codex](https://github.com/openai/codex/blob/main/codex-rs/core/config.schema.json) (`enabled_tools`, `disabled_tools`), [Antigravity](https://antigravity.google/docs/mcp/) (`enabledTools`, `disabledTools`) and [Gemini CLI](https://github.com/google-gemini/gemini-cli/blob/main/docs/reference/configuration.md) (`includeTools`, `excludeTools`) are searchable. A denial wins within the same client registration, including when an older export still lists the method. A configured name establishes neither availability nor permission. Another app can have its own independent route to the same method.
+
 - The first search reconciles the catalog. One process holds the observer lock and other clients read the same atomic generations. A surviving client can become the observer when the leader closes.
 - Directory notifications are coalesced. Reconciliation catches replacement files, some editor saves, new plugin installations, missed events and filesystems that lack notifications. The intervals above are targets. Large directories and host load affect latency.
-- A malformed source leaves the previous complete generation searchable with a notice. `agent-hub status` shows the last check. Fix the source and run `agent-hub scan` for an immediate retry. A file that no longer matches its stored hash cannot be opened from a stale result.
+- A malformed source leaves the last complete generation of the same view searchable with a notice. Changing which folders, clients, account or names are included invalidates that fallback. Missing explicit settings files and malformed source selections stop discovery. `agent-hub status` shows the last check. Fix the source and run `agent-hub scan` for an immediate retry. A file that no longer matches its stored hash cannot be opened from a stale result.
 - Identical packages collapse into one result. A differing package of the same name retains its own ID. Use `open_item` to see `other_versions`, or supply `source` when searching. Exclusions are discovery settings. They do not revoke independent access in the native app.
 - The private cache stores local paths, descriptions, file digests, connector labels, method names, registration fingerprints and explicitly reviewed schemas. It does not cache private skill bodies or client arguments. Protect the state directory with mode `0700`. Each private file must be owned by the current user and have mode `0600` or tighter.
 

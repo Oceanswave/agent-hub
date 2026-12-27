@@ -222,6 +222,8 @@ def run(args):
                 '[hub]\nbuiltin = true\nwatch = true\nprojects = []\n# gateway = "http://127.0.0.1:8765"\n'
             )
         return {"created": True}
+    if args.config is None and "AGENT_HUB_CONFIG" in os.environ:
+        args.config = Path(os.environ["AGENT_HUB_CONFIG"])
     if args.config and not args.config.expanduser().is_file():
         raise ValueError("Explicit settings file missing")
     if mode == "connect":

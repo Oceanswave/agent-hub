@@ -31,8 +31,8 @@ def portable(raw):
         key: v
         for key, v in data.items()
         if key in {"name", "description", "license", "compatibility"}
-        and safe_string(" ".join(str(v).split()), 2048)
         and isinstance(v, str)
+        and safe_string(" ".join(v.split()), 2048)
     }
     return (
         b"---\n"
@@ -62,7 +62,7 @@ def package_info(pkg):
             raw = read_text(base, name)
             if name == "SKILL.md":
                 if raw.startswith(b"---"):
-                    header = yaml.safe_load(raw.split(b"---", 2)[1])
+                    header = yaml.safe_load(raw.split(b"\n---", 1)[0][4:])
                     if isinstance(header, dict):
                         title = header.get("name")
                         if safe_string(title, 100) and slug(title):
@@ -145,6 +145,8 @@ def connector_cards(plan):
         routes = []
         for row in sorted(entries, key=lambda e: (e["client"], e["origin"])):
             record = {k: row[k] for k in ("client", "status", "transport", "origin")}
+            if row["methods"] and row["origin"] in {"project", "plugin", "settings"}:
+                record["listing"] = "Configured names only"
             if record not in routes:
                 routes.append(record)
             for method in row["methods"]:
