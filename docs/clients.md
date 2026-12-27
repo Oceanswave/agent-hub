@@ -21,7 +21,7 @@ Agent Hub does not rewrite or uninstall any existing server. If another server a
 
 For the HTTP catalog alone, open the dashboard and select **Connect an agent**. Use the Streamable HTTP endpoint shown. Native clients vary by release, so check the active configuration path in the client. The [Grok Bot MCP overview](https://docs.grok.com/grok-bot/mcp) describes its cloud transport and authentication constraints.
 
-For [private cross-client requests](private-calls.md), each agent should use its own exact client label and the same trusted state directory. Use a fresh session after upgrading. On a Mac, add `--mac-review` to `connect` when generating a registration to enable interactive launch on request. Existing registrations can append the flag to `serve`. Clients without this flag exchange a one-use review prompt.
+For [private calls](private-calls.md), give each agent its own exact client label and use the same trusted state directory. Open new connections after upgrading. Two clients can use `listen` and `call` directly. On a Mac, add `--mac-direct` to `connect` or the generated `serve` arguments to offer reviewed delivery when no owner is listening. Run `agent-hub prepare-mac` once for the optional desktop helper. Older registrations keep their original behavior for `request`. The legacy `--mac-review` option and `--mac-direct` are mutually exclusive.
 
 ## Source selection
 

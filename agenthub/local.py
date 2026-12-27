@@ -393,9 +393,9 @@ class Library:
         return annotate(row, data, self.client)
 
 
-def create_server(settings, client="Local", *, live=None, presenter=None):
+def create_server(settings, client="Local", *, live=None, presenter=None, direct=None):
     lib = Library(settings, client, live=live)
-    relay = Relay(lib.live, client, presenter=presenter)
+    relay = Relay(lib.live, client, presenter=presenter, direct=direct)
     hub = FastMCP(
         "Agent Hub · Local",
         lifespan=relay.lifespan,

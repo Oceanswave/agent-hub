@@ -18,6 +18,8 @@ from mcp_types import ToolAnnotations
 
 from .native_ipc import TICKET, Endpoint, exchange, token
 from .native_policy import Target, principal, resolve, screen
+from .native_ready import Receiver, offer
+from .sources import label_ok
 from .storage import digest
 
 TTL = 600
@@ -54,6 +56,10 @@ def prompt(ticket, describe=False):
         f"{review}Reply using native_tool and this ticket. Decline if not permitted or fail if unavailable. "
         "No shell, fallback, rerouting or automatic retry."
     )
+
+
+class DeliveryBlocked(Exception):
+    """Only a fixed, operator-safe reason from a local delivery adapter."""
 
 
 class Job:
@@ -137,10 +143,14 @@ class Job:
 class Relay:
     """Each stdio session holds only its own pending requests and claim secrets."""
 
-    def __init__(self, live, client, *, presenter=None, lifetime=TTL, owners=None):
+    def __init__(
+        self, live, client, *, presenter=None, direct=None, lifetime=TTL, owners=None
+    ):
         self.live = live
         self.client = principal(client)
         self.presenter = presenter
+        self.direct = direct
+        self.receiver = None
         self.owners = owners
         self.lifetime = lifetime
         self.jobs = {}
@@ -167,23 +177,32 @@ class Relay:
 
     def close(self):
         self.closed = True
+        if self.receiver is not None:
+            self.receiver.close()
         for job_id in list(self.jobs):
             self.forget(job_id)
         self.claims.clear()
 
-    async def submit(self, target, arguments, open_owner):
+    async def submit(
+        self, target, arguments, open_owner, *, direct=False, wait_seconds=0
+    ):
         if self.owners is not None and (
             self.client not in self.owners or target.owner not in self.owners
         ):
             raise ToolError("Choose a registered local owner.")
-        if open_owner and not self.presenter:
+        if not direct and open_owner and not self.presenter:
             raise ToolError(
                 "No interactive launcher is configured. Use open_owner=false for a review prompt."
             )
         body = screen(arguments)
         pin = await asyncio.to_thread(resolve, self.live, target)
         async with self.lock:
-            if self.closed or len(self.jobs) >= MAX_ACTIVE or self.claims:
+            if (
+                self.closed
+                or len(self.jobs) >= MAX_ACTIVE
+                or self.claims
+                or self.receiver
+            ):
                 raise ToolError("Finish existing requests before opening a new one.")
             job = Job(target, body, pin, self.live, self.lifetime)
             if any(j.key == job.key for j in self.jobs.values()):
@@ -203,7 +222,49 @@ class Relay:
             "expires_in_seconds": self.lifetime,
             "next": "Keep this connection open. Use native_tool action=result with this ticket. Never retry an uncertain action.",
         }
-        if open_owner:
+        if direct:
+            try:
+                if await offer(self.live.dir, self.client, target.owner, job.ticket):
+                    reply["delivery"] = (
+                        "One waiting connection accepted the pickup. Awaiting owner review."
+                    )
+                elif self.direct and open_owner is not False:
+                    receipt = await self.direct(
+                        target, job.ticket, self.live.dir, job.fresh
+                    )
+                    if not receipt:
+                        self.forget(identifier)
+                        return {
+                            "state": "declined",
+                            "message": "Delivery was cancelled.",
+                        }
+                    reply["delivery"] = receipt
+                else:
+                    raise DeliveryBlocked(
+                        "No waiting owner. The owner can use native_tool action=listen with the exact sender. No launch was attempted."
+                    )
+            except DeliveryBlocked as problem:
+                if job.state == "pending":
+                    self.forget(identifier)
+                    return {"state": "unavailable", "message": str(problem)}
+                reply["delivery"] = (
+                    "Check the owner's response. Do not repeat the request."
+                )
+            except BaseException:
+                self.forget(identifier)
+                raise
+            if wait_seconds or job.state in TERMINAL:
+                response = await self.result(identifier, wait_seconds)
+                if response["state"] in TERMINAL:
+                    return response
+                reply.update(response)
+            else:
+                reply["state"] = job.state
+            if reply["state"] == "claimed":
+                reply["delivery"] = (
+                    "The owner received the request. Its usual permissions still apply."
+                )
+        elif open_owner:
             try:
                 launched = await self.presenter(target, job.ticket)
             except BaseException:
@@ -220,10 +281,39 @@ class Relay:
             )
         return reply
 
-    async def receive(self, ticket):
+    async def listen(self, sender, seconds):
+        """Accept at most one call during this MCP invocation, with no background worker."""
+        if (
+            not label_ok(sender)
+            or sender != principal(sender)
+            or sender == self.client
+            or self.client in self.live.settings.hidden
+            or sender in self.live.settings.hidden
+            or self.owners is not None
+            and not {self.client, sender} <= self.owners
+        ):
+            raise ValueError("Invalid sender")
+        async with self.lock:
+            if self.closed or self.receiver or self.jobs or self.claims:
+                raise ValueError("Session already in use")
+            self.receiver = Receiver(self.live.dir, sender, self.client)
+        try:
+            ticket = await self.receiver.wait(seconds)
+        finally:
+            self.receiver = None
+        if ticket is None:
+            return {
+                "state": "idle",
+                "message": "No request arrived. This connection is no longer waiting.",
+            }
+        claimed = await self.receive(ticket, expected_sender=sender)
+        return {**claimed, "ticket": ticket}
+
+    async def receive(self, ticket, *, expected_sender=None):
         async with self.lock:
             if (
                 self.closed
+                or self.receiver
                 or ticket in self.claims
                 or len(self.claims) >= MAX_ACTIVE
                 or self.jobs
@@ -231,7 +321,13 @@ class Relay:
                 raise ValueError("Cannot receive another request")
             initial = await self.send(ticket, "inspect")
             target = Target(**initial["target"])
-            if self.client != target.owner:
+            if (
+                self.client != target.owner
+                or expected_sender is not None
+                and target.sender != expected_sender
+                or self.owners is not None
+                and not {self.client, target.sender} <= self.owners
+            ):
                 raise ValueError("Wrong recipient")
             pin = await asyncio.to_thread(resolve, self.live, target)
             response = await self.send(ticket, "receive", pin=pin)
@@ -324,6 +420,8 @@ class Relay:
         @hub.tool(annotations=ACTION)
         async def native_tool(
             action: Literal[
+                "call",
+                "listen",
                 "request",
                 "describe",
                 "receive",
@@ -334,20 +432,44 @@ class Relay:
                 "cancel",
             ],
             owner: str = "",
+            sender: str = "",
             connector: str = "",
             method: str = "",
             arguments: dict | None = None,
             ticket: str = "",
             result: dict | None = None,
             wait_seconds: int = 0,
-            open_owner: bool = False,
+            open_owner: bool | None = None,
         ) -> dict:
-            """Private cross-client calls. Request one exact connector: id, owner, method and arguments. For schema only use describe without method. Set open_owner=true for configured interactive review, otherwise relay the review_prompt privately. Owner calls receive, uses native approvals, then finish with minimal result or decline/fail. Requester polls result (0–20s) or cancel with its own ticket. Pending is not success. No credentials."""
+            """Private calls. Use call with exact connector: id, owner, method, arguments and wait_seconds=10. Use describe for metadata. A waiting owner takes priority, otherwise configured Mac delivery asks before opening the owner. Keep checking result with the same ticket (0–20s) while pending or claimed. Never send a draft or retry. An owner can listen once for a named sender or receive a delivered ticket. Check intent, preserve native permissions, then finish with a minimal result or decline/fail. No secrets."""
             try:
-                if action in {"request", "describe"}:
+                if not 0 <= wait_seconds <= 20:
+                    raise ValueError("Invalid timeout")
+                if action == "listen":
+                    if (
+                        owner
+                        or connector
+                        or method
+                        or arguments is not None
+                        or ticket
+                        or result is not None
+                        or open_owner is not None
+                    ):
+                        raise ValueError(
+                            "Only the expected sender and timeout are accepted"
+                        )
+                    return await self.listen(sender, wait_seconds or 20)
+                if sender:
+                    raise ValueError("Unexpected sender")
+                if action in {"call", "request", "describe"}:
+                    direct = (
+                        action == "call"
+                        or self.direct is not None
+                        or (action == "describe" and wait_seconds > 0)
+                    )
                     if (
                         ticket
-                        or wait_seconds
+                        or (wait_seconds and not direct)
                         or result is not None
                         or (action == "describe" and (arguments or method))
                     ):
@@ -355,7 +477,13 @@ class Relay:
                     target = Target(
                         self.client, owner, connector, method, action == "describe"
                     )
-                    return await self.submit(target, arguments or {}, open_owner)
+                    return await self.submit(
+                        target,
+                        arguments or {},
+                        open_owner,
+                        direct=direct,
+                        wait_seconds=wait_seconds,
+                    )
                 if (
                     not TICKET.fullmatch(ticket)
                     or owner
@@ -364,7 +492,6 @@ class Relay:
                     or arguments is not None
                     or open_owner
                     or (result is not None) != (action == "finish")
-                    or not 0 <= wait_seconds <= 20
                     or wait_seconds
                     and action != "result"
                 ):

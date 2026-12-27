@@ -4,7 +4,7 @@ build-backend = "uv_build"
 
 [project]
 name = "agent-hub-mcp"
-version = "0.2.0"
+version = "0.3.0"
 description = "Private cross-client MCP calls and live skill discovery with a separate curated HTTP gateway"
 readme = "README.md"
 requires-python = ">=3.12,<3.14"

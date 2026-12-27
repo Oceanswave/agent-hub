@@ -126,7 +126,7 @@ The 79 entries below include adjacent projects, foundational tools and some impo
 
 ## Deliberate limits
 
-- A matching name does not convey caller identity or authorization. Agent Hub leaves client-only logins, writes, consent flows, arbitrary stdio commands, billing, device control and account-specific actions in the original app.
+- A matching name does not convey caller identity or authorization. [Direct local calls](private-calls.md) let two agents exchange a request and result without someone forwarding a draft. Agent Hub leaves client-only logins, writes, consent flows, arbitrary stdio commands, billing, device control and account-specific actions in the original app.
 - Enterprise identity federation, SSO/SCIM, cluster scheduling, global quota storage, provider failover and distributed tracing require an external platform or additional policy. This repository supplies per-process limits and a local or network-contained service.
 - Discovery is lexical. It uses local tags, aliases, exact matching and a bounded typo fallback. It does not send text to a hosted embedding model.
 - The public snapshot is a deliberate publication boundary. Unreviewed local edits, private exports and credentials never get uploaded as a side effect of scanning. A cloud-only client must provide an approved local export or another supported interface.

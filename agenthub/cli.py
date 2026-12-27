@@ -25,7 +25,7 @@ def parser():
         type=Path,
         help="Local settings TOML. Defaults to ~/.config/agent-hub/settings.toml",
     )
-    p.add_argument("--version", action="version", version="%(prog)s 0.2.0")
+    p.add_argument("--version", action="version", version="%(prog)s 0.3.0")
     commands = p.add_subparsers(dest="command", required=True)
     commands.add_parser(
         "init", help="Create local settings without replacing an existing file"
@@ -54,10 +54,16 @@ def parser():
             help="Client label such as Codex or Claude Code",
         )
         if name in {"connect", "serve"}:
-            c.add_argument(
+            delivery = c.add_mutually_exclusive_group()
+            delivery.add_argument(
                 "--mac-review",
                 action="store_true",
                 help="Enable interactive owner review on a trusted Mac",
+            )
+            delivery.add_argument(
+                "--mac-direct",
+                action="store_true",
+                help="Permit one reviewed pickup in the named Mac client without manual forwarding",
             )
         if name == "connect":
             c.add_argument(
@@ -75,6 +81,10 @@ def parser():
             c.add_argument("--path", default="SKILL.md")
         if name in ("search", "open"):
             c.add_argument("--offset", type=int, default=0)
+    commands.add_parser(
+        "prepare-mac",
+        help="Build the optional desktop delivery helper locally without opening an app",
+    )
     c = commands.add_parser(
         "import", help="Validate and replace a configured private connector export"
     )
@@ -187,6 +197,8 @@ def registration(args):
     options.extend(["serve", "--client", args.client])
     if args.mac_review:
         options.append("--mac-review")
+    if args.mac_direct:
+        options.append("--mac-direct")
     entry = {"command": command, "args": options}
     if args.format == "toml":
         return (
@@ -266,16 +278,29 @@ def run(args):
             "changes": data["changes"],
             "ok": live.health().get("ok", False),
         }
+    if mode == "prepare-mac":
+        from .native import DeliveryBlocked
+        from .native_delivery import compile_sender
+
+        try:
+            compile_sender(config.state)
+        except DeliveryBlocked as error:
+            raise ValueError(str(error)) from None
+        return {"prepared": True, "opened_apps": False}
     if mode in {"serve", "search", "open"}:
         if mode == "serve":
             from .local import create_server
 
-            presenter = None
+            presenter = direct = None
             if args.mac_review:
                 from .native_mac import present
 
                 presenter = present
-            create_server(config, args.client, presenter=presenter).run(
+            elif args.mac_direct:
+                from .native_delivery import dispatch
+
+                direct = dispatch
+            create_server(config, args.client, presenter=presenter, direct=direct).run(
                 transport="stdio", show_banner=False
             )
             return None

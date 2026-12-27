@@ -9,6 +9,10 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 ASSETS = {
     "agenthub/site/" + n for n in ("app.js", "index.html", "style.css", "icon.svg")
+} | {
+    "agenthub/native_delivery.swift",
+    "agenthub/native_delivery.py",
+    "agenthub/native_ready.py",
 }
 BLOCKED = {
     "private",

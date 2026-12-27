@@ -4,6 +4,7 @@
 !agenthub/
 !agenthub/*.py
 agenthub/native*.py
+agenthub/native*.swift
 agenthub/local.py
 !agenthub/site/
 !agenthub/site/index.html

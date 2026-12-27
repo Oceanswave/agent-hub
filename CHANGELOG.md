@@ -1,5 +1,12 @@
 # Release notes
 
+## 0.3.0
+
+- Added `native_tool` actions `call` and `listen` for one direct request between trusted local agents. A caller can wait for an immediate result or poll the same request. Direct calls never ask a person to forward a draft.
+- Added opt-in `--mac-direct` delivery for interactive owners and `prepare-mac` to compile the desktop helper locally. A delivery confirmation leaves the owner's normal approvals in force. Older `--mac-review` registrations keep their previous behavior.
+- Recheck live connector definitions and filters before delivery and reply, without scanning unrelated skill files on an unchanged route. A failed or changed definition can stop a pending call.
+- Added tests for every direction among five synthetic owners, simultaneous listeners, timeouts, refused requests, single-use results and uncertain delivery. No changes to the shared HTTP catalog or Code Mode permissions.
+
 ## 0.2.0
 
 - Added a private `native_tool` for cross-client requests. The owning agent uses its normal MCP, account and approval controls. A one-use local channel carries requests, refusals and owner-reported results.
