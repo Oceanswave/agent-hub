@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import math
 import os
 import re
 from dataclasses import dataclass, field
@@ -61,6 +62,11 @@ PROJECTS = {
     "Windsurf": (".windsurf/skills", "", ""),
 }
 EXCLUDED = {"agent-hub", "user-agent-hub", "agenthub", "agent-hub-mcp"}
+SELECTORS = {
+    "Antigravity": ("enabledTools", "disabledTools"),
+    "Codex": ("enabled_tools", "disabled_tools"),
+    "Gemini CLI": ("includeTools", "excludeTools"),
+}
 NATIVE_ONLY = {"structural-biology", "chemistry", "genomics"}
 STATES = {
     "connected",
@@ -97,6 +103,20 @@ def url_ok(url):
     )
 
 
+def string_list(value, name):
+    if not isinstance(value, list) or any(
+        not isinstance(v, str) or not v.strip() or not v.isprintable() for v in value
+    ):
+        raise ValueError(f"Expected an array of strings for {name}")
+    return value
+
+
+def interval(raw, lower, upper):
+    if type(raw) not in (float, int) or not math.isfinite(raw):
+        raise ValueError("Expected a finite scan interval")
+    return max(lower, min(upper, float(raw)))
+
+
 @dataclass
 class Settings:
     home: Path
@@ -115,26 +135,56 @@ class Settings:
     imports: dict[str, Path] = field(default_factory=dict)
     account: str = ""
 
+    def view(self):
+        """Bind cached metadata to the local selection that authorized its use."""
+        return digest(
+            {
+                "home": str(self.home),
+                "builtin": self.builtin,
+                "projects": sorted(map(str, self.projects)),
+                "roots": {
+                    n: sorted(map(str, paths)) for n, paths in self.roots.items()
+                },
+                "configs": [(n, str(p), k) for n, p, k in self.configs],
+                "imports": {n: str(p) for n, p in self.imports.items()},
+                "hidden": sorted(self.hidden),
+                "excluded": sorted(self.ignore),
+                "account": self.account,
+            }
+        )
+
     @classmethod
     def load(cls, path=None, *, home=None):
         home = (home or Path.home()).resolve()
+        explicit = path is not None or "AGENT_HUB_CONFIG" in os.environ
         path = Path(
             path
             or os.getenv("AGENT_HUB_CONFIG", home / ".config/agent-hub/settings.toml")
         ).expanduser()
+        if explicit and not path.is_file():
+            raise ValueError("Explicit settings file missing")
         if path.is_symlink():
             raise ValueError("The settings file must be local")
         if path.exists() and (
-            path.stat().st_uid != os.getuid() or path.stat().st_mode & 0o022
+            path.stat().st_uid != os.getuid()
+            or path.stat().st_mode & 0o022
+            or path.stat().st_nlink != 1
         ):
             raise ValueError("Do not allow other users to change discovery settings")
         conf = config(path) if path.exists() else {}
+        if not isinstance(conf, dict) or any(
+            not isinstance(conf.get(key, {}), dict)
+            for key in ("hub", "skills", "imports", "prefer")
+        ):
+            raise ValueError("Expected settings tables")
         if set(conf) - {"hub", "skills", "connectors", "imports", "prefer"}:
             raise ValueError("Unknown settings section")
 
         def resolve(x):
+            if not isinstance(x, str) or not x.strip() or not x.isprintable():
+                raise ValueError("Expected a nonempty source path")
             p = Path(x).expanduser()
-            return (p if p.is_absolute() else path.parent / p).absolute()
+            return Path(os.path.abspath(p if p.is_absolute() else path.parent / p))
 
         h = conf.get("hub", {})
         if set(h) - {
@@ -151,31 +201,70 @@ class Settings:
         }:
             raise ValueError("Unknown hub setting")
         base = resolve(
-            os.getenv("AGENT_HUB_HOME", h.get("state", home / ".local/state/agent-hub"))
+            os.getenv(
+                "AGENT_HUB_HOME", h.get("state", str(home / ".local/state/agent-hub"))
+            )
         )
-        if path.exists() and base == path.parent:
+        if (
+            base in {home, Path("/")}
+            or path.exists()
+            and base == path.parent.absolute()
+        ):
             raise ValueError("Use a separate state directory")
         s = cls(home, base)
         for key in ("builtin", "watch"):
             if key in h and not isinstance(h[key], bool):
                 raise TypeError("Expected a boolean setting")
             setattr(s, key, h.get(key, True))
-        s.projects = [resolve(p) for p in h.get("projects", [])]
+        s.projects = [
+            resolve(p) for p in string_list(h.get("projects", []), "projects")
+        ]
         s.roots = {
-            n: [resolve(v) for v in values]
+            n: [resolve(v) for v in string_list(values, "skills")]
             for n, values in conf.get("skills", {}).items()
         }
+        if base in s.projects or any(base in values for values in s.roots.values()):
+            raise ValueError("Private state cannot be a project or skill root")
+        connectors = conf.get("connectors", [])
+        if not isinstance(connectors, list) or any(
+            not isinstance(c, dict)
+            or not {"client", "path"} <= c.keys() <= {"client", "path", "key"}
+            or not valid_name(c.get("key", "mcpServers"))
+            for c in connectors
+        ):
+            raise ValueError("Invalid connector layout")
         s.configs = [
             (c["client"], resolve(c["path"]), c.get("key", "mcpServers"))
-            for c in conf.get("connectors", [])
+            for c in connectors
         ]
         s.imports = {n: resolve(v) for n, v in conf.get("imports", {}).items()}
+        if len(set(s.imports.values())) != len(s.imports) or any(
+            p == path.absolute()
+            or p.parent == base
+            or p in {entry[1] for entry in s.configs}
+            for p in s.imports.values()
+        ):
+            raise ValueError("Use dedicated import files outside the state root")
+        if not all(
+            slug(k) and safe_string(v, 160) for k, v in conf.get("prefer", {}).items()
+        ):
+            raise ValueError("Invalid preferred source")
         s.prefer = {slug(k): v for k, v in conf.get("prefer", {}).items()}
-        s.hidden = set(h.get("exclude_clients", []))
-        s.ignore = {slug(n) for n in h.get("exclude_names", [])}
-        s.delay = max(0.25, min(60, float(h.get("poll_seconds", 2))))
-        s.fallback = max(s.delay, min(300, float(h.get("rescan_seconds", 24))))
+        s.hidden = set(string_list(h.get("exclude_clients", []), "exclude_clients"))
+        s.ignore = {
+            slug(n) for n in string_list(h.get("exclude_names", []), "exclude_names")
+        }
+        s.delay = interval(h.get("poll_seconds", 2), 0.25, 60)
+        s.fallback = interval(h.get("rescan_seconds", 24), s.delay, 300)
         s.account = h.get("grok_account_hash", "")
+        if (
+            not isinstance(s.account, str)
+            or s.account
+            and not re.fullmatch(r"[a-f0-9]{64}", s.account)
+        ):
+            raise ValueError("Invalid local account selection")
+        if not isinstance(h.get("gateway", ""), str):
+            raise ValueError("Expected a gateway origin")
         s.gateway = h.get("gateway", "").rstrip("/")
         if s.gateway and not url_ok(s.gateway):
             raise ValueError(
@@ -198,6 +287,37 @@ class Plan:
     candidates: dict = field(default_factory=dict, repr=False)
     routed: list[dict] = field(default_factory=list)
     excluded: set = field(default_factory=set)
+    selectors: dict = field(default_factory=dict, repr=False)
+
+    def filtered(self, client, name, methods):
+        """Do not resurrect excluded names from a local cache or a second source."""
+        allowed, denied = self.selectors.get((client, slug(name)), (None, set()))
+        return sorted(
+            n for n in set(methods) - denied if allowed is None or n in allowed
+        )
+
+    def selection(self, client, name, value, enabled):
+        keys = SELECTORS.get(client.partition(" · ")[0])
+        if not keys:
+            return []
+        include, exclude = keys
+        if enabled and not {include, exclude}.intersection(value):
+            return []
+        allowed, denied = self.selectors.get((client, slug(name)), (None, set()))
+        if not enabled:
+            allowed = set()
+        else:
+            for key in keys:
+                if key in value and not all(
+                    valid_name(n) for n in string_list(value[key], key)
+                ):
+                    raise ValueError("Invalid tool selection")
+            if include in value:
+                chosen = set(value[include])
+                allowed = chosen if allowed is None else allowed & chosen
+            denied = denied.union(value.get(exclude, []))
+        self.selectors[client, slug(name)] = allowed, denied
+        return sorted(allowed - denied) if allowed else []
 
     def load(self, path):
         self.files.add(path)
@@ -260,11 +380,13 @@ class Plan:
                 if "url" in value or "httpUrl" in value
                 else "native"
             )
+            names = self.selection(client, name, value, enabled)
             # Paths, secret material, URLs, headers, environment and arguments never enter the catalog.
             self.add(
                 client,
                 name,
                 "configured" if enabled else "disabled",
+                names,
                 origin=provider,
                 transport=transport,
             )
@@ -387,23 +509,35 @@ def computer_catalog(folder, plan, *, account_hash=""):
         plan.files.add(p)
         try:
             entry = config(p)
+            if not isinstance(entry, dict):
+                raise ValueError("Invalid catalog entry")
             if "invalidatedAtMs" in entry:
                 invalidated = max(invalidated, int(entry["invalidatedAtMs"]))
             elif entry.get("accountScope") and isinstance(entry.get("tools"), list):
+                entry["listStartedAtMs"] = int(entry.get("listStartedAtMs", 0))
                 now[p] = entry
         except (OSError, ValueError, TypeError):
             plan.issues.append("Grok Bot · unreadable local catalog")
-    scopes = {digest(d["accountScope"]) for d in now.values()}
+    active = [d for d in now.values() if d["listStartedAtMs"] > invalidated]
+    scopes = {digest(d["accountScope"]) for d in active}
     if len(scopes) > 1 and not account_hash:
         plan.issues.append("Grok Bot · multiple accounts, select a local scope first")
         return
-    for row in now.values():
-        if int(row.get("listStartedAtMs", 0)) <= invalidated:
-            continue
+    latest = {}
+    for row in active:
         if account_hash and digest(row["accountScope"]) != account_hash:
             continue
         name = row.get("serverIdentifier", "")
         if not label_ok(name) or re.fullmatch(r"[0-9a-f-]{24,}", name, re.I):
+            continue
+        prior = latest.get(name)
+        if not prior or row["listStartedAtMs"] > prior[0]:
+            latest[name] = (row["listStartedAtMs"], row)
+        elif row["listStartedAtMs"] == prior[0] and row != prior[1]:
+            latest[name] = (prior[0], None)
+    for name, (_, row) in sorted(latest.items()):
+        if row is None:
+            plan.issues.append("Grok Bot · conflicting local catalog entries")
             continue
         tools = [
             t["name"]
@@ -428,6 +562,7 @@ def exported(plan, client, file):
     if (
         not isinstance(data, dict)
         or data.keys() != {"version", "connectors"}
+        or type(data["version"]) is not int
         or data["version"] != 1
         or not isinstance(data["connectors"], list)
     ):
@@ -439,6 +574,8 @@ def exported(plan, client, file):
             or set(c) - {"name", "status", "methods"}
             or not label_ok(c.get("name"))
             or not isinstance(c.get("methods", []), list)
+            or not all(valid_name(n) for n in c.get("methods", []))
+            or len(c.get("methods", [])) != len(set(c.get("methods", [])))
             or slug(c["name"]) in seen
         ):
             raise ValueError("Invalid or duplicate connector entry")
@@ -494,15 +631,22 @@ def discover(s: Settings):
             project.is_symlink()
             or not project.is_dir()
             or project == s.home
+            or project == Path("/")
             or not safe_string(project.name)
         ):
             continue
         for client, (folder, filename, key) in PROJECTS.items():
             if client not in s.hidden:
                 label = client + " · " + project.name
-                if (project / folder).exists():
+                if (project / folder).exists() and (
+                    project / folder
+                ).resolve().is_relative_to(project.resolve()):
                     plan.roots.append((label, project / folder, False))
-                if filename and (project / filename).is_file():
+                if (
+                    filename
+                    and (project / filename).is_file()
+                    and (project / filename).resolve().is_relative_to(project.resolve())
+                ):
                     plan.register(label, project / filename, key, provider="project")
     for client, folders in s.roots.items():
         if client not in s.hidden:
@@ -513,6 +657,10 @@ def discover(s: Settings):
     for client, path in s.imports.items():
         if client not in s.hidden:
             exported(plan, client, path)
+    for server in plan.connectors:
+        server["methods"] = plan.filtered(
+            server["client"], server["name"], server["methods"]
+        )
     if (s.state / "routes.json").is_file():
         from .routes import index_routes
 
