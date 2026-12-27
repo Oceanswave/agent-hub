@@ -1,0 +1,9 @@
+# Standalone demo. The CLI resolves relative filenames beside this file.
+[hub]
+builtin = false
+state = "../.agent-hub/demo"
+poll_seconds = 2
+rescan_seconds = 20
+
+[skills]
+Demo = ["skills"]

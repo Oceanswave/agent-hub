@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!requirements.txt
+!agenthub/
+!agenthub/*.py
+!agenthub/site/
+!agenthub/site/index.html
+!agenthub/site/app.js
+!agenthub/site/style.css
+!agenthub/site/icon.svg

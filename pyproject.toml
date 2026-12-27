@@ -1,0 +1,50 @@
+[build-system]
+requires = ["uv_build>=0.10.9,<0.11"]
+build-backend = "uv_build"
+
+[project]
+name = "agent-hub-mcp"
+version = "0.1.0"
+description = "Private, live discovery for agent skills and MCP servers, with a separate curated HTTP gateway"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Agent Hub contributors"}]
+dependencies = [
+  "fastmcp==4.2.11",
+  "mcp>=2.4.1,<3",
+  "uvicorn>=0.35",
+  "pyyaml>=6.0.2",
+  "watchfiles>=1.1",
+  "jsonschema>=4.23",
+  "httpx2>=2.0",
+  "starlette>=0.47",
+  "pydantic>=2.10",
+  "json5>=0.12",
+]
+
+[project.scripts]
+agent-hub = "agenthub.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Oceanswave/agent-hub"
+Issues = "https://github.com/Oceanswave/agent-hub/issues"
+
+[dependency-groups]
+dev = ["pytest>=8.4","pytest-asyncio>=1.2","ruff>=0.14"]
+
+[tool.uv.build-backend]
+module-name = "agenthub"
+module-root = ""
+source-include = ["docs/*.md", "docs/*.json", "tools/*.py", "tools/*.sh", "examples/**", "tests/*.py", "runner/*", "deploy/**", "Dockerfile", "compose*.yaml", "requirements.txt", "uv.lock", ".dockerignore", "SECURITY.md"]
+
+[tool.pytest.ini_options]
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "B", "I", "UP", "ASYNC"]

@@ -1,0 +1,22 @@
+# Copy to ~/.config/agent-hub/settings.toml and edit for your own machine.
+[hub]
+builtin = true
+watch = true
+projects = []
+exclude_names = []
+exclude_clients = []
+# gateway = "http://127.0.0.1:8765"
+
+# [skills]
+# Team = ["~/work/team/skills"]
+
+# [[connectors]]
+# client = "Other client"
+# path = "~/.config/other/mcp.json"
+# key = "mcpServers"
+
+# [imports]
+# "Grok Bot" = "~/.local/state/agent-hub/imports/grok.json"
+
+# [prefer]
+# release-notes = "Codex"

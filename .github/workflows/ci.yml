@@ -1,0 +1,53 @@
+name: Verify
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    name: Verify package
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.10.9"
+          enable-cache: false
+      - uses: denoland/setup-deno@22d081ff2d3a40755e97629de92e3bcbfa7cf2ed # v2.0.5
+        with:
+          deno-version: v2.9.8
+      - run: uv sync --python 3.12 --locked
+      - run: uv run --frozen ruff check agenthub tests tools
+      - run: uv run --frozen ruff format --check agenthub tests tools
+      - run: uv export --frozen --no-dev --no-emit-project --no-header | diff - requirements.txt
+      - run: uv run --frozen python -m pytest -q
+        env:
+          REQUIRE_DENO: "1"
+      - run: uv build
+      - run: uv run --frozen python tools/check_dist.py
+  containers:
+    name: Verify containers
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.10.9"
+          enable-cache: false
+      - run: uv sync --locked --python 3.12
+      - name: Stage reviewed test fixture
+        run: |
+          .venv/bin/agent-hub --config examples/settings.toml plan --registry examples/registry.toml
+          .venv/bin/agent-hub --config examples/settings.toml publish --registry examples/registry.toml --approve 6c1d0b39af44d759
+      - run: HUB_DOMAIN=demo.example.invalid docker compose -f compose.tailnet.yaml config --quiet
+      - run: docker compose up --build -d --wait --wait-timeout 120
+      - run: .venv/bin/python tools/smoke.py
+      - if: failure()
+        run: docker compose logs --tail=100
+      - if: always()
+        run: docker compose down --volumes

@@ -1,0 +1,49 @@
+services:
+  runner:
+    build: ./runner
+    user: "10001:10001"
+    network_mode: none
+    read_only: true
+    volumes: [ipc:/ipc]
+    tmpfs: ["/tmp:size=24m,noexec,nosuid,nodev,mode=1777"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 48
+    mem_limit: 256m
+    memswap_limit: 256m
+    cpus: 1
+    restart: unless-stopped
+    logging: &logging
+      driver: json-file
+      options: {max-size: "5m", max-file: "2"}
+    healthcheck:
+      test: ["CMD", "python", "-c", "from pathlib import Path; assert Path('/ipc/worker.sock').is_socket()"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  hub:
+    build: .
+    user: "10001:10001"
+    read_only: true
+    environment:
+      HUB_REQUIRE_WORKER: "1"
+      HUB_DOMAIN: ${HUB_DOMAIN:-localhost}
+      HUB_REQUESTS_PER_MINUTE: ${HUB_REQUESTS_PER_MINUTE:-600}
+    volumes:
+      - ${HUB_RELEASE_DIR:-./data}:/data:ro
+      - ipc:/ipc:ro
+    tmpfs: ["/tmp:size=32m,noexec,nosuid,nodev,mode=1777"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 512m
+    pids_limit: 96
+    restart: unless-stopped
+    logging: *logging
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8765/readyz', timeout=4).read()"]
+      interval: 10s
+      timeout: 6s
+      retries: 5
+      start_period: 20s
+volumes:
+  ipc: {}

@@ -1,0 +1,13 @@
+services:
+  runner:
+    extends: {file: compose.services.yaml, service: runner}
+  hub:
+    extends: {file: compose.services.yaml, service: hub}
+    depends_on:
+      runner: {condition: service_healthy}
+    environment:
+      HUB_BIND: 0.0.0.0
+      HUB_ALLOW_NETWORK: "1"
+    ports: ["127.0.0.1:8765:8765"]
+volumes:
+  ipc: {}

@@ -1,0 +1,7834 @@
+{
+  "observed": "2026-12-27",
+  "queries": {
+    "gateway": {
+      "matches": 3475,
+      "sample": 100,
+      "partial": false
+    },
+    "aggregator": {
+      "matches": 813,
+      "sample": 100,
+      "partial": false
+    },
+    "skills": {
+      "matches": 1744,
+      "sample": 100,
+      "partial": false
+    },
+    "config": {
+      "matches": 282,
+      "sample": 100,
+      "partial": false
+    },
+    "code": {
+      "matches": 419,
+      "sample": 100,
+      "partial": false
+    },
+    "search": {
+      "matches": 194,
+      "sample": 100,
+      "partial": false
+    },
+    "skills-mcp": {
+      "matches": 10299,
+      "sample": 100,
+      "partial": false
+    }
+  },
+  "distinct": 671,
+  "description_signals": {
+    "search": 173,
+    "gateway": 222,
+    "code mode": 91,
+    "policy": 102,
+    "observability": 44,
+    "skills": 254,
+    "sync": 183
+  },
+  "rows": [
+    {
+      "name": "google-labs-code/stitch-skills",
+      "stars": 19049,
+      "license": "Apache-2.0",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "Agents365-ai/drawio-skill",
+      "stars": 11505,
+      "license": "NOASSERTION",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "maximhq/bifrost",
+      "stars": 10693,
+      "license": "Apache-2.0",
+      "signals": [
+        "search",
+        "gateway",
+        "code mode"
+      ],
+      "cohorts": [
+        "gateway",
+        "code"
+      ]
+    },
+    {
+      "name": "Gentleman-Programming/gentle-ai",
+      "stars": 10115,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "xingkongliang/skills-manager",
+      "stars": 8275,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "FlorianBruniaux/claude-code-ultimate-guide",
+      "stars": 7785,
+      "license": "CC-BY-SA-4.0",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "jacob-bd/gemini-notebook-mcp-cli",
+      "stars": 6791,
+      "license": "MIT",
+      "signals": [
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "octelium/octelium",
+      "stars": 4303,
+      "license": "AGPL-3.0",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "aws/agent-toolkit-for-aws",
+      "stars": 3872,
+      "license": "Apache-2.0",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "runkids/skillshare",
+      "stars": 3865,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "snyk/agent-scan",
+      "stars": 3398,
+      "license": "Apache-2.0",
+      "signals": [
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "microsoft/skills",
+      "stars": 3383,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "supercorp-ai/supergateway",
+      "stars": 3101,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "Vincentwei1021/video-talkcraft",
+      "stars": 2986,
+      "license": "NOASSERTION",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "samanhappy/mcphub",
+      "stars": 2950,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "yctimlin/mcp_excalidraw",
+      "stars": 2781,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills",
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "KevRojo/Dulus",
+      "stars": 2388,
+      "license": "GPL-3.0",
+      "signals": [
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "Nexting-ai/nexting",
+      "stars": 2323,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "AmoyLab/Unla",
+      "stars": 2285,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "hanzohanzhe/Grandet",
+      "stars": 2143,
+      "license": "NOASSERTION",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "alexgaoth/awesome-reverse-engineered",
+      "stars": 1978,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "search",
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "Aas-ee/open-webSearch",
+      "stars": 1961,
+      "license": "Apache-2.0",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "qufei1993/skills-hub",
+      "stars": 1945,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "timescale/pg-aiguide",
+      "stars": 1901,
+      "license": "Apache-2.0",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "legeling/PromptHub",
+      "stars": 1854,
+      "license": "AGPL-3.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "universal-tool-calling-protocol/code-mode",
+      "stars": 1793,
+      "license": "MPL-2.0",
+      "signals": [],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "microsoft/azure-skills",
+      "stars": 1730,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "nduckmink/arkon",
+      "stars": 1546,
+      "license": "NOASSERTION",
+      "signals": [
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "better-auth/better-icons",
+      "stars": 1532,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "ridafkih/keeper.sh",
+      "stars": 1517,
+      "license": "AGPL-3.0",
+      "signals": [
+        "sync",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "wilwaldon/Claude-Code-Frontend-Design-Toolkit",
+      "stars": 1486,
+      "license": null,
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "specstoryai/getspecstory",
+      "stars": 1403,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "chubbyguan/chubbyskills",
+      "stars": 1393,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "Rimagination/scansci-pdf",
+      "stars": 1350,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "caliber-labs/ai-setup",
+      "stars": 1335,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills",
+        "config"
+      ]
+    },
+    {
+      "name": "TanStack/cli",
+      "stars": 1306,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "jerry-ai-dev/MODULAR-RAG-MCP-SERVER",
+      "stars": 1231,
+      "license": null,
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "hashgraph-online/hol-guard",
+      "stars": 1196,
+      "license": "Apache-2.0",
+      "signals": [
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "fahniazz/shorts-studio-skills",
+      "stars": 1158,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "apify/mcpc",
+      "stars": 1148,
+      "license": "Apache-2.0",
+      "signals": [
+        "search",
+        "gateway",
+        "skills",
+        "code mode",
+        "policy"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "borski/travel-hacking-toolkit",
+      "stars": 1141,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "hujjun/mcd-saver-strategist",
+      "stars": 1127,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "LLMQuant/awesome-trading-agents",
+      "stars": 1126,
+      "license": "CC0-1.0",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "agentic-community/mcp-gateway-registry",
+      "stars": 1109,
+      "license": "Apache-2.0",
+      "signals": [
+        "search",
+        "gateway",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "vstorm-co/agenticos",
+      "stars": 1101,
+      "license": "Apache-2.0",
+      "signals": [
+        "skills",
+        "observability"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "jiweiyeah/Skills-Manager",
+      "stars": 1081,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "huizhi-ai/AI-IAM",
+      "stars": 1076,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "artokun/comfyui-mcp",
+      "stars": 1042,
+      "license": "MIT",
+      "signals": [
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "JamesDimachkie/make-the-film",
+      "stars": 1037,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "retentioneering/retentioneering-tools",
+      "stars": 956,
+      "license": "Apache-2.0",
+      "signals": [
+        "skills",
+        "observability"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "microsoft/mcp-gateway",
+      "stars": 948,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "with-pebbly/aseprite-ai-artist",
+      "stars": 924,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "HelpCode-ai/anythingmcp",
+      "stars": 894,
+      "license": "AGPL-3.0",
+      "signals": [
+        "gateway",
+        "skills",
+        "observability"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "mrbizarro/Phosphene",
+      "stars": 800,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "SourceWeft/SourceWeft",
+      "stars": 792,
+      "license": "NOASSERTION",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "ThinkWatchProject/ThinkWatch",
+      "stars": 764,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway",
+        "observability"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "tbxark/mcp-proxy",
+      "stars": 763,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "Zafer-Liu/hivedock",
+      "stars": 757,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "genomoncology/biomcp",
+      "stars": 710,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "infragate/capa",
+      "stars": 681,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "Moessif/code-video-showcase",
+      "stars": 656,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "YichengYang-Ethan/oracle3-prediction-market-agent",
+      "stars": 652,
+      "license": "Apache-2.0",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "marianfoo/sap-ai-mcp-servers",
+      "stars": 640,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "xr843/Master-skill",
+      "stars": 633,
+      "license": "NOASSERTION",
+      "signals": [
+        "skills",
+        "observability"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "sno-ai/mda",
+      "stars": 618,
+      "license": "Apache-2.0",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "mirli-ai/soundbox",
+      "stars": 613,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "level09/enferno",
+      "stars": 570,
+      "license": "MIT",
+      "signals": [
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "HotRiceNoodles/CrossLink",
+      "stars": 565,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway",
+        "observability"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "realZillionX/InspireSkill",
+      "stars": 564,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "gateway",
+        "skills",
+        "observability"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "TheDecipherist/claude-code-mastery",
+      "stars": 563,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "1mcp-app/agent",
+      "stars": 554,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "ythx-101/ask-search",
+      "stars": 541,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "zhuyansen/agent-skills-hub",
+      "stars": 538,
+      "license": "MIT",
+      "signals": [
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "RealZST/HarnessKit",
+      "stars": 530,
+      "license": "Apache-2.0",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "RevylAI/revyl-cli",
+      "stars": 528,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "Piebald-AI/gemini-cli-desktop",
+      "stars": 527,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "claude-world/notebooklm-skill",
+      "stars": 522,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "harish-gaggar/mcp-server-gateway",
+      "stars": 519,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "TheLunarCompany/lunar",
+      "stars": 511,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "mathiaschu/meta-ads-analyzer",
+      "stars": 486,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "jabrena/plinth",
+      "stars": 472,
+      "license": "Apache-2.0",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "Dominic789654/awesome-deepseek-harness",
+      "stars": 471,
+      "license": "NOASSERTION",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "wenlan-app/wenlan",
+      "stars": 469,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "xiajiajun516/dsh-config-manager",
+      "stars": 466,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "burugo/one-mcp",
+      "stars": 423,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "K-Dense-AI/claude-skills-mcp",
+      "stars": 410,
+      "license": "Apache-2.0",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "intellectronica/skillz",
+      "stars": 409,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "lasso-security/mcp-gateway",
+      "stars": 405,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "mcpware/cross-code-organizer",
+      "stars": 399,
+      "license": "MIT",
+      "signals": [
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "getagentseal/agentseal",
+      "stars": 395,
+      "license": "NOASSERTION",
+      "signals": [
+        "skills",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "ethanplusai/designtaste",
+      "stars": 394,
+      "license": "MIT",
+      "signals": [
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "yunshenwuchuxun/smart-drawio-next",
+      "stars": 365,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "aartiq/servicenow-mcp",
+      "stars": 356,
+      "license": "NOASSERTION",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "vishalsachdev/canvas-mcp",
+      "stars": 356,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "escape9th/x-post-reader",
+      "stars": 346,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "tonyzedginidze/svgdiagram",
+      "stars": 346,
+      "license": "NOASSERTION",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "nirholas/cryptocurrency.cv",
+      "stars": 343,
+      "license": "NOASSERTION",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "sepehr071/iran-mcp",
+      "stars": 337,
+      "license": "NOASSERTION",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "readwiseio/readwise-skills",
+      "stars": 336,
+      "license": null,
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "knoxgraeme/skillfish",
+      "stars": 335,
+      "license": "AGPL-3.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "ShZhao27208/Aut_Sci_Write",
+      "stars": 317,
+      "license": "AGPL-3.0",
+      "signals": [
+        "sync",
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "JSONbored/awesome-claude",
+      "stars": 312,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "xiaoguo123456/qc-meteo",
+      "stars": 303,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "hyl64/jlcmcp",
+      "stars": 301,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "chrlsio/agent-skills",
+      "stars": 294,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "Comfy-Org/comfy-skills",
+      "stars": 292,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "speakeasy-api/gram",
+      "stars": 288,
+      "license": "AGPL-3.0",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "hanishrao/collective-ai-tools",
+      "stars": 277,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "microsoft/Dataverse-skills",
+      "stars": 276,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "dujonwalker/project-nova",
+      "stars": 271,
+      "license": null,
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "tsonglew/dutis",
+      "stars": 267,
+      "license": null,
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "XimilalaXiang/DeLive",
+      "stars": 263,
+      "license": "Apache-2.0",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "Vladimir-Human/ru-marketplace-mcp",
+      "stars": 260,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "yuque/yuque-ecosystem",
+      "stars": 257,
+      "license": null,
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "jaccen/Awesome-Gaussian-Skills",
+      "stars": 253,
+      "license": "Apache-2.0",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "btsouth/toolport",
+      "stars": 252,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "JosssphZhou/groki-bot",
+      "stars": 249,
+      "license": "BSL-1.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "dmarcguardhq/parse-dmarc",
+      "stars": 244,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway",
+        "observability"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "Xquik-dev/x-twitter-scraper",
+      "stars": 240,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "seranking/seo-skills",
+      "stars": 238,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "skills",
+        "observability"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "bimwright/rvt-mcp",
+      "stars": 234,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "Adancurusul/embedded-debugger-mcp",
+      "stars": 231,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "huggingface/pwc-cli",
+      "stars": 231,
+      "license": null,
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "skydoves/android-skills-mcp",
+      "stars": 231,
+      "license": "NOASSERTION",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "RobThePCGuy/Claude-Patent-Creator",
+      "stars": 230,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "DojoCodingLabs/remotion-superpowers",
+      "stars": 229,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "Kilo-Org/kilo-marketplace",
+      "stars": 227,
+      "license": "Apache-2.0",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "glifxyz/glif-mcp-server",
+      "stars": 227,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "Hmbown/aleph",
+      "stars": 220,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "alexgreensh/repo-forensics",
+      "stars": 219,
+      "license": "NOASSERTION",
+      "signals": [
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "engasnm111/lnwjud",
+      "stars": 215,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "e2b-dev/awesome-mcp-gateways",
+      "stars": 206,
+      "license": null,
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "zgsm-ai/everything-ai-coding",
+      "stars": 202,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "adamwattis/mcp-proxy-server",
+      "stars": 201,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "20235106-huynk/rosettex",
+      "stars": 199,
+      "license": "NOASSERTION",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "kisaragi-mochi/stackchan-mcp",
+      "stars": 198,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "wpsnote/wpsnote-skills",
+      "stars": 198,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "github/gh-aw-mcpg",
+      "stars": 197,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "hminhphi/kicad-pcb-workflow",
+      "stars": 196,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "sahenjp/mekiki",
+      "stars": 194,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "WaterTian/wechat-devtools-mcp",
+      "stars": 192,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "minipuft/claude-prompts-mcp",
+      "stars": 192,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "Goldziher/ai-rulez",
+      "stars": 188,
+      "license": "MIT",
+      "signals": [
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "bestagentkits/motion-video-skill",
+      "stars": 187,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "slackapi/slack-skills-plugin",
+      "stars": 187,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "shanliuling/skills-link",
+      "stars": 185,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "konnga/skill-buddy",
+      "stars": 183,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "aipotheosis-labs/gate22",
+      "stars": 182,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway",
+        "observability"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "dominikbraun/openlune",
+      "stars": 182,
+      "license": "Apache-2.0",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "miroapp/miro-ai",
+      "stars": 179,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "groovesheet/groovesheet-plugins",
+      "stars": 174,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "AndyShaman/add_to_NotebookLM",
+      "stars": 172,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "UiPath/coder_eval",
+      "stars": 171,
+      "license": "Apache-2.0",
+      "signals": [
+        "skills",
+        "code mode"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "agiletec-inc/airis-mcp-gateway",
+      "stars": 170,
+      "license": "MIT",
+      "signals": [],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "khendzel/skills-janitor",
+      "stars": 169,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "GBSOSS/-mcp-to-skill-converter",
+      "stars": 163,
+      "license": null,
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "aiguicai/MCP-Gateway",
+      "stars": 162,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway",
+        "skills-mcp"
+      ]
+    },
+    {
+      "name": "postrv/forgemax",
+      "stars": 162,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway",
+        "code mode"
+      ],
+      "cohorts": [
+        "gateway",
+        "code"
+      ]
+    },
+    {
+      "name": "Usmansayed/scubiee",
+      "stars": 157,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "search"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "cunninghamcard-bit/gemini-workspace",
+      "stars": 153,
+      "license": "MIT",
+      "signals": [
+        "skills",
+        "code mode",
+        "policy"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "lightconetech/mcp-gateway",
+      "stars": 153,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "voidmind-io/voidllm",
+      "stars": 153,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "iamtouchskyer/memex",
+      "stars": 144,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "bruceyan1028/discovery-one",
+      "stars": 142,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "sitbon/magg",
+      "stars": 142,
+      "license": "AGPL-3.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "zeikar/iki",
+      "stars": 142,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "Faixiang/UI-Kit-Aggregator-MCP",
+      "stars": 138,
+      "license": "MIT",
+      "signals": [],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "NetLops/SoSearch",
+      "stars": 137,
+      "license": "NOASSERTION",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "acehoss/mcp-gateway",
+      "stars": 130,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "Kuadrant/mcp-gateway",
+      "stars": 116,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "s840207702/feijian",
+      "stars": 110,
+      "license": "GPL-3.0",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "iart-ai/javascript-animation-skills",
+      "stars": 109,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "widefleet/widefleet",
+      "stars": 109,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "amtiYo/agents",
+      "stars": 104,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills",
+        "config"
+      ]
+    },
+    {
+      "name": "farrashaykar/AnywhereMCP",
+      "stars": 102,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "BRO3886/ical",
+      "stars": 101,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "MikkoParkkola/mcp-gateway",
+      "stars": 101,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "hope1026/weppy-roblox-mcp",
+      "stars": 100,
+      "license": "NOASSERTION",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide",
+      "stars": 100,
+      "license": null,
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "toroleapinc/claude-brain",
+      "stars": 99,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "soma-intelligence/open-health-sync",
+      "stars": 98,
+      "license": "AGPL-3.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "kina-cmd/agent-skill-sync",
+      "stars": 97,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "william-garden/sync-skill",
+      "stars": 96,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "stuinfla/ruvnet-brain",
+      "stars": 92,
+      "license": "NOASSERTION",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "system1970/opencode-antigravity-acp",
+      "stars": 90,
+      "license": "MIT",
+      "signals": [
+        "skills",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "dcc-mcp/dcc-mcp-core",
+      "stars": 86,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway",
+        "skills"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "jgravelle/jdatamunch-mcp",
+      "stars": 84,
+      "license": "NOASSERTION",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "liuxingqitd/skills-hub",
+      "stars": 83,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "mdwsk88/ms-365-21v-mcp-server",
+      "stars": 80,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "ChengTang1205/signal-brief",
+      "stars": 77,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "dudu555-djiao/codex-workbuddy-gateway",
+      "stars": 77,
+      "license": null,
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "Bene-2020/plane-codex-mcp",
+      "stars": 75,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "BrOrlandi/whatsapp-mcp-server",
+      "stars": 74,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "Win-Hao/knowledge-video",
+      "stars": 72,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "claude-world/trend-pulse",
+      "stars": 72,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "getgaal/gaal",
+      "stars": 71,
+      "license": "AGPL-3.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "iart-ai/kinetic-typography-skills",
+      "stars": 70,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "vtxf/mcp-all-in-one",
+      "stars": 70,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "cchao123/skills-manager",
+      "stars": 68,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "igiamronit/justbetter-mcp",
+      "stars": 65,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "r33drichards/mcp-js",
+      "stars": 65,
+      "license": "AGPL-3.0",
+      "signals": [
+        "code mode",
+        "policy"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "Milktang0128/myskills",
+      "stars": 63,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills",
+        "config"
+      ]
+    },
+    {
+      "name": "bimwright/dwg-mcp",
+      "stars": 63,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "nicepkg/vsync",
+      "stars": 63,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills",
+        "config"
+      ]
+    },
+    {
+      "name": "ryanjoachim/mcp-batchit",
+      "stars": 60,
+      "license": null,
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "openziti/mcp-gateway",
+      "stars": 59,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway",
+        "aggregator"
+      ]
+    },
+    {
+      "name": "beautyfree/skiller",
+      "stars": 58,
+      "license": "NOASSERTION",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "ai-gateways/awesome-ai-gateways",
+      "stars": 57,
+      "license": "CC0-1.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "runninwithitmarketing/hermes-skill-deck",
+      "stars": 55,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "makenotion/notion-skills-github-sync",
+      "stars": 54,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "runelay/runelay",
+      "stars": 54,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway",
+        "skills"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "walkskysu/digital-human-koubo-comfyui",
+      "stars": 54,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "iamr0s/agent-mcp",
+      "stars": 53,
+      "license": "GPL-3.0",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "ndizazzo/saddle",
+      "stars": 53,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "RomaRogov/cocos-code-mode",
+      "stars": 52,
+      "license": "Apache-2.0",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "adamos486/skulto",
+      "stars": 51,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "leshchenko1979/fast-mcp-telegram",
+      "stars": 51,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "scrypster/huginn",
+      "stars": 51,
+      "license": "NOASSERTION",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "KenisLabs/arka-mcp-gateway",
+      "stars": 50,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "farhan-syah/motion-video-skill",
+      "stars": 50,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "slash9494/ai-config-sync-manager",
+      "stars": 50,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills",
+        "config"
+      ]
+    },
+    {
+      "name": "joeseesun/qiaomu-llm-mcp",
+      "stars": 49,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "saranambiar/hyperframes-video-agent-skills",
+      "stars": 48,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "tianyupaipai-cmd/stackchan-cloud-mcp",
+      "stars": 46,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "giantswarm/muster",
+      "stars": 45,
+      "license": "Apache-2.0",
+      "signals": [
+        "search",
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "allisterb/Camel",
+      "stars": 44,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "kochetkov-ma/claude-brewcode",
+      "stars": 43,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "search",
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "leandro-jm/mcp-gateway",
+      "stars": 43,
+      "license": "Apache-2.0",
+      "signals": [
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "roddutra/agent-mcp-gateway",
+      "stars": 41,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "theognis1002/mcp-gateway",
+      "stars": 41,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "TrialAndErrorAI/appstore-connect-mcp",
+      "stars": 40,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "gatekit-ai/gatekit",
+      "stars": 40,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "FranRom/pupila",
+      "stars": 38,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "agentrust-io/cmcp",
+      "stars": 38,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "bimwright/ipt-mcp",
+      "stars": 38,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway",
+        "observability"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "assimelha/cmcp",
+      "stars": 36,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway",
+        "code mode"
+      ],
+      "cohorts": [
+        "aggregator",
+        "code"
+      ]
+    },
+    {
+      "name": "w3z4y4/mcp-gateway",
+      "stars": 36,
+      "license": null,
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "cosformula/douban-sync-skill",
+      "stars": 35,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "remdek/mcp-router",
+      "stars": 35,
+      "license": null,
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "sourceant/sourceant",
+      "stars": 35,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "Chemaclass/agnostic-ai",
+      "stars": 34,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "fanzhongwei/mcp-gateway",
+      "stars": 34,
+      "license": "GPL-3.0",
+      "signals": [],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "lucky-aeon/mcp-gateway",
+      "stars": 34,
+      "license": null,
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "jschuller/mcp-server-servicenow",
+      "stars": 33,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "nirholas/crypto-data-aggregator",
+      "stars": 33,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "tinh2/skills-hub-registry",
+      "stars": 33,
+      "license": null,
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "tofucurd/score-sync-video",
+      "stars": 33,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "LIghtJUNction/ssmcp",
+      "stars": 32,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "ashvvvvv/prism-mail",
+      "stars": 32,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "oidebrett/mcpauth",
+      "stars": 32,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "Kasakir-AI/agent-sync",
+      "stars": 31,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills",
+        "config"
+      ]
+    },
+    {
+      "name": "aymendn/gw",
+      "stars": 31,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "conradomateu/mycelium",
+      "stars": 31,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "fiberplane/mcp-gateway",
+      "stars": 31,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "observability"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "fieldviolence/polyrouter-mcp",
+      "stars": 31,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "JosuaZxz/ricks-clip-skill",
+      "stars": 30,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "riponcm/CharAI",
+      "stars": 30,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "sampleXbro/agentsmesh",
+      "stars": 30,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills",
+        "config"
+      ]
+    },
+    {
+      "name": "trevorsandy/ai-suite",
+      "stars": 30,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "unrelated-ai/mcp-gateway",
+      "stars": 30,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway",
+        "aggregator"
+      ]
+    },
+    {
+      "name": "KIMJINWOO4/vue-skills",
+      "stars": 29,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "MarimerLLC/mcp-aggregator",
+      "stars": 29,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "Portus-Gateway/Portus",
+      "stars": 29,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "getcargohq/cargo-skills",
+      "stars": 29,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills",
+        "observability"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "ruvnet/chatgpt-dev-mode",
+      "stars": 29,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "policy"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "8eeth0ven/bfs-clicker",
+      "stars": 28,
+      "license": null,
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "MingoZacwu/DataNexa",
+      "stars": 28,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "Walvez/dsh-codex-sync",
+      "stars": 28,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "aloth/overleaf-skill",
+      "stars": 28,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills",
+        "config"
+      ]
+    },
+    {
+      "name": "MariyaSha/Docker_MCPGUIApp",
+      "stars": 27,
+      "license": null,
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "dqIndieGames/remote-pc-mcp-gateway",
+      "stars": 27,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "imprvhub/mcp-rss-aggregator",
+      "stars": 27,
+      "license": "MPL-2.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "joshrotenberg/mcp-proxy",
+      "stars": 27,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "josskixg/lytune",
+      "stars": 27,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "mcplama/mcplama",
+      "stars": 27,
+      "license": "AGPL-3.0",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "shinerio/SkillFlow",
+      "stars": 27,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "gateway",
+        "skills"
+      ],
+      "cohorts": [
+        "skills",
+        "config"
+      ]
+    },
+    {
+      "name": "10K-Digital/lovable-agent-skills",
+      "stars": 25,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "DevvGwardo/impeccable",
+      "stars": 25,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "grimmerk/memsaga",
+      "stars": 25,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "Consiliency/pmcp",
+      "stars": 24,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "asashiki/mcp-switch",
+      "stars": 24,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "fadwen/ai-powershell-standards",
+      "stars": 24,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "johncattrall/keymap-ai",
+      "stars": 24,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills",
+        "observability"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "mKeRix/toolscript",
+      "stars": 24,
+      "license": null,
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "nikuscs/glooit",
+      "stars": 24,
+      "license": null,
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "chenhunghan/code-mode-skill",
+      "stars": 23,
+      "license": "MIT",
+      "signals": [
+        "skills",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "hoangnb24/mcp-code-mode",
+      "stars": 23,
+      "license": null,
+      "signals": [],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "mcp360/unified-gateway-mcp",
+      "stars": 23,
+      "license": null,
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "ShaunTsai/skill-google-calendar",
+      "stars": 22,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "christianreiss/codex-orchestrator",
+      "stars": 22,
+      "license": "GPL-3.0",
+      "signals": [
+        "sync",
+        "policy"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "codingjam/bridge-mcp",
+      "stars": 22,
+      "license": "NOASSERTION",
+      "signals": [
+        "search",
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "daltoniam/switchboard",
+      "stars": 22,
+      "license": "NOASSERTION",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "eznix86/mcp-gateway",
+      "stars": 22,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "tesseron-dev/tesseron",
+      "stars": 22,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "webrix-ai/secure-mcp-gateway",
+      "stars": 22,
+      "license": "MIT",
+      "signals": [],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "hanlulong/overleaf-sync-now",
+      "stars": 21,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "tohmsc/openvitals-public",
+      "stars": 21,
+      "license": null,
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "HaochenSHI66/claude-awesome-video-creation",
+      "stars": 20,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "M-R-Abedini/Electronics_AI",
+      "stars": 20,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "airlock-dev/airlock",
+      "stars": 20,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "bharat2808/codex-universal-proxy",
+      "stars": 20,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "bitget-wallet-ai-lab/bitget-wallet-mcp",
+      "stars": 20,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "haorantang97/Personal-Ontology",
+      "stars": 20,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway",
+        "skills"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "hobru/sap-mcp-gateway-copilot-studio",
+      "stars": 20,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "mroops0111/openapi-mcp-gateway",
+      "stars": 20,
+      "license": "MIT",
+      "signals": [
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "neverinfamous/memory-journal-mcp",
+      "stars": 20,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "code mode",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "viteinfinite/sync-skills",
+      "stars": 20,
+      "license": null,
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "AndreAlbuquerque/claude-config",
+      "stars": 19,
+      "license": null,
+      "signals": [
+        "sync",
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "RomaRogov/unity-code-mode",
+      "stars": 19,
+      "license": "Apache-2.0",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "emdash-cms/skills",
+      "stars": 19,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "freakyflow/garminskill",
+      "stars": 19,
+      "license": null,
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "gabe4coding/claude-code-mode",
+      "stars": 19,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "giantswarm/agent-platform",
+      "stars": 19,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "henba1/scrubjay",
+      "stars": 19,
+      "license": "NOASSERTION",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "mikecann/plugbear",
+      "stars": 19,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "syklayou-glitch/video-shotcraft",
+      "stars": 19,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "NotNull92/workforge-mcp",
+      "stars": 18,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "VibRev/idax",
+      "stars": 18,
+      "license": "Apache-2.0",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "mcp-hangar/mcp-hangar",
+      "stars": 18,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "mipo-ai/mipo",
+      "stars": 18,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway",
+        "code mode"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "vaquarkhan/aegis-mcp-gateway",
+      "stars": 18,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "wrong-nebula/planner",
+      "stars": 18,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "HarshalRathore/harshal-mcp-proxy",
+      "stars": 17,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "Immersive-Media-Technologies/aftereffects-mcp-imt",
+      "stars": 17,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "Lightning-Learning-Studios/yochai-kg",
+      "stars": 17,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "SidPad03/unified-mcp-gateway",
+      "stars": 17,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "aytzey/paper-pilot",
+      "stars": 17,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "search"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "kukapay/crypto-rss-mcp",
+      "stars": 17,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "maximhq/bifrost-benchmarking",
+      "stars": 17,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "zaber-dev/free-ai-gateway",
+      "stars": 17,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "skills"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "zhaolianghz/clawbox",
+      "stars": 17,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "gateway",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "arc-mcp/arc1-adt-abap-mcp-ext",
+      "stars": 16,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "benmouad-ai/darija-word-captions",
+      "stars": 16,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "bimwright/nwd-mcp",
+      "stars": 16,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "hackrloylord/roblox-shorts-skill-updated-v1.1",
+      "stars": 16,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "lizc2003/kloop",
+      "stars": 16,
+      "license": "Apache-2.0",
+      "signals": [
+        "code mode",
+        "policy"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "loLollipop/research-mcp-aggregator",
+      "stars": 16,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "oalles/springai-mcp-gateway",
+      "stars": 16,
+      "license": null,
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "suntay44/motionable",
+      "stars": 16,
+      "license": "NOASSERTION",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "teamchong/drawmode",
+      "stars": 16,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "x0c/agentsync",
+      "stars": 16,
+      "license": "NOASSERTION",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills",
+        "config"
+      ]
+    },
+    {
+      "name": "dcc-mcp/dcc-mcp-unreal",
+      "stars": 15,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "dcc-mcp/dcc-mcp-zbrush",
+      "stars": 15,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "fulln/cinevlog-agent",
+      "stars": 15,
+      "license": "NOASSERTION",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "intelligexhq/chronos",
+      "stars": 15,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway",
+        "observability"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "karashiiro/my-cool-proxy",
+      "stars": 15,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "krishnashakula/toollens",
+      "stars": 15,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "lumeyore/zevan",
+      "stars": 15,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "opensite-ai/opensite-skills",
+      "stars": 15,
+      "license": null,
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "pipeworx-io/pipeworx",
+      "stars": 15,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "ruslanmv/avatar-renderer-mcp",
+      "stars": 15,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "sujay2306/mcp-orbit",
+      "stars": 15,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "thiagomendes/mcpx",
+      "stars": 15,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "gateway"
+      ]
+    },
+    {
+      "name": "zhyd1997/poros",
+      "stars": 15,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "2030ai/2030ai-claudecode-allecosystem-sync",
+      "stars": 14,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "Guck111/fenek-portfolio-companion",
+      "stars": 14,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "Soflutionltd/McpHub",
+      "stars": 14,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "code mode",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "ZenAppDev/zenpie",
+      "stars": 14,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "gateway",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "aicrafted/searxng-mcp",
+      "stars": 14,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "dhruvwill/skills-cli",
+      "stars": 14,
+      "license": null,
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "moatazhamada/ai-omni-skills",
+      "stars": 14,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills",
+        "config"
+      ]
+    },
+    {
+      "name": "perforce/perforce-agentic-gateway",
+      "stars": 14,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "sunwu51/orz-mcp",
+      "stars": 14,
+      "license": null,
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "0xrsydn/loker",
+      "stars": 13,
+      "license": "Apache-2.0",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "Liyux3/scholar-mcp",
+      "stars": 13,
+      "license": "NOASSERTION",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "MaesHughes/wuxing-search-mcp",
+      "stars": 13,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "PotatoDog1669/skills-hub",
+      "stars": 13,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "gateway",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "domdomegg/mcp-aggregator",
+      "stars": 13,
+      "license": "MIT",
+      "signals": [],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "eze-is/Chat-Memo",
+      "stars": 13,
+      "license": null,
+      "signals": [
+        "sync",
+        "search"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "neverinfamous/db-mcp",
+      "stars": 13,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "code mode",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "onsails/ccsync",
+      "stars": 13,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "suozi44/versecut",
+      "stars": 13,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills",
+        "config"
+      ]
+    },
+    {
+      "name": "ziad-hsn/code-mode-toon",
+      "stars": 13,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "Alamoooooooo/alamo-skills",
+      "stars": 12,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "AlexAnsart/demo-studio",
+      "stars": 12,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "MiiKiyoshi/tex-mcp-web",
+      "stars": 12,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "digital-duck/st_rag_mcp",
+      "stars": 12,
+      "license": "Apache-2.0",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "internetyev/cross-agent-memory-kit",
+      "stars": 12,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "skills",
+        "config"
+      ]
+    },
+    {
+      "name": "makbn/mcp_mediator",
+      "stars": 12,
+      "license": "GPL-3.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "mohamed-ashraf-elsaed/aletheia-mem",
+      "stars": 12,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "neverinfamous/postgres-mcp",
+      "stars": 12,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "code mode",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "ouruocun-dotcom/raw-rag-agent-memory",
+      "stars": 12,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "safernandez666/CyberPulse",
+      "stars": 12,
+      "license": null,
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "vibery-studio/gws-mcp",
+      "stars": 12,
+      "license": "Apache-2.0",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "xsourabhsharma/remotion-marketing-video-skill",
+      "stars": 12,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "02loveslollipop/OpenCROW",
+      "stars": 11,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "skills",
+        "config"
+      ]
+    },
+    {
+      "name": "ANVEAI/motion-pack",
+      "stars": 11,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "HaloSync-Aggregator/polarhub-mcp-client",
+      "stars": 11,
+      "license": "MIT",
+      "signals": [],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "Vibetool/talking-head-video",
+      "stars": 11,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "barndog-ai/barndog-cli",
+      "stars": 11,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "borzelo/hotel-price-aggregator",
+      "stars": 11,
+      "license": "MIT",
+      "signals": [],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "endara-ai/endara-relay",
+      "stars": 11,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "feimacode/awesome-open-design",
+      "stars": 11,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "jx-codes/mcp-rpc",
+      "stars": 11,
+      "license": null,
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "leeknowsai/paperclip-plugin-superpowers",
+      "stars": 11,
+      "license": null,
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "leeroybrun/mcp-superassistant-proxy",
+      "stars": 11,
+      "license": null,
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "matthisholleville/argocd-mcp",
+      "stars": 11,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "policy"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "sharbelxyz/video-editor",
+      "stars": 11,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "sidleo/llm-wiki",
+      "stars": 11,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "search"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "Dayc-l/claude-codex-session-link",
+      "stars": 10,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "Hardik500/quick-commerce-mcp",
+      "stars": 10,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "JordanGunn/oasr",
+      "stars": 10,
+      "license": "NOASSERTION",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "MarvinRomson/master-mcp",
+      "stars": 10,
+      "license": null,
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "abhayla/claude-best-practices",
+      "stars": 10,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "beixiyo/ai-sync",
+      "stars": 10,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "danieliser/code-mode",
+      "stars": 10,
+      "license": null,
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "neverinfamous/mysql-mcp",
+      "stars": 10,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "code mode",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "nicolasakf/unity",
+      "stars": 10,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "pacoEzq/starccm-javadoc-mcp",
+      "stars": 10,
+      "license": "BSD-3-Clause",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "seilk/claude-teleport",
+      "stars": 10,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "skills"
+      ]
+    },
+    {
+      "name": "xingyulu23/Academix",
+      "stars": 10,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "KGT24k/mcp-tool-search",
+      "stars": 9,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "asafmo2810/smode",
+      "stars": 9,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "dropoutsanta/uni-mcp-gateway",
+      "stars": 9,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "jmpijll/fortimanager-code-mode-mcp",
+      "stars": 9,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "code mode"
+      ],
+      "cohorts": [
+        "code",
+        "search"
+      ]
+    },
+    {
+      "name": "joaquinbejar/ai-crew-sync",
+      "stars": 9,
+      "license": "MIT",
+      "signals": [],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "k2so-dev/junctio",
+      "stars": 9,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "kninrin-droid/code-mode-antigravity",
+      "stars": 9,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "p1s4/mcp-search-proxy",
+      "stars": 9,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator",
+        "search"
+      ]
+    },
+    {
+      "name": "Cashcoin123/Cashcoin123",
+      "stars": 8,
+      "license": null,
+      "signals": [
+        "search",
+        "gateway",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "adityadebnath009/Project-M",
+      "stars": 8,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "armalite/data-product-hub",
+      "stars": 8,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "code2rich/rigdepot",
+      "stars": 8,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "danieliser/codemode-unified",
+      "stars": 8,
+      "license": null,
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "doominkim/illithid",
+      "stars": 8,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "fedosov/agent-sync",
+      "stars": 8,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "mpomav/sutra-revit-mcp",
+      "stars": 8,
+      "license": "NOASSERTION",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "naotaka3/mcp-proxy-hub",
+      "stars": 8,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "paularlott/llmrouter",
+      "stars": 8,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "yolonir/pi-codemcp",
+      "stars": 8,
+      "license": "MIT",
+      "signals": [
+        "code mode",
+        "policy"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "DevonFulcher/monty-mcp",
+      "stars": 7,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "Gitmaxd/droid-mode",
+      "stars": 7,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "Leoyang183/sync-agents-settings",
+      "stars": 7,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "TennousuAthena/kiwisearch",
+      "stars": 7,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "arpan65/TripAI-Multi-Agent-AI-Travel-Planner",
+      "stars": 7,
+      "license": null,
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "berntpopp/genefoundry-router",
+      "stars": 7,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "cishengziyou/CodexSync",
+      "stars": 7,
+      "license": null,
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "code4161/memgit",
+      "stars": 7,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "dhruv-anand-aintech/agent-rules-sync",
+      "stars": 7,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "dwillitzer/mcp-aggregator",
+      "stars": 7,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "jpazvd/unicefstats-mcp",
+      "stars": 7,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "mamboyepez17/trendscope",
+      "stars": 7,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "nikhilpravinpise/FreelanceMCP",
+      "stars": 7,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "nseniak/mcphero",
+      "stars": 7,
+      "license": "AGPL-3.0",
+      "signals": [
+        "gateway",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "rupinder2/mcp-orchestrator",
+      "stars": 7,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "EviterLesRoses2/cc98-mcp",
+      "stars": 6,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "ImBIOS/tool-search-mcp",
+      "stars": 6,
+      "license": null,
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "Narasimha1997/sift",
+      "stars": 6,
+      "license": "Apache-2.0",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator",
+        "search"
+      ]
+    },
+    {
+      "name": "codelitt/codemode-x",
+      "stars": 6,
+      "license": null,
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "darco81/skills-radar",
+      "stars": 6,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "dreamor/MemVault",
+      "stars": 6,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "search"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "francisco-m001/opencode-mcp-tool-search",
+      "stars": 6,
+      "license": "MIT",
+      "signals": [],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "haohaomin/zotero-codex",
+      "stars": 6,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "kuaiyukuaikuai/dsh-agent-sync",
+      "stars": 6,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "lcbro/lcbro-mcp",
+      "stars": 6,
+      "license": null,
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "maxgfr/conforme",
+      "stars": 6,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "ryanreh99/skills-sync",
+      "stars": 6,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "sganiere/CyberNewsMCP",
+      "stars": 6,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "unisong/agent-title-sync",
+      "stars": 6,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "Aliothmoon/mcplex",
+      "stars": 5,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "ForgedApps/mcpflare",
+      "stars": 5,
+      "license": "MIT",
+      "signals": [
+        "code mode",
+        "policy"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "Helter5/agentbridge",
+      "stars": 5,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "Junhan2/lever",
+      "stars": 5,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "buildagenta/adk-code-mode",
+      "stars": 5,
+      "license": "Apache-2.0",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "ctxprotocol/sdk",
+      "stars": 5,
+      "license": null,
+      "signals": [
+        "search",
+        "policy"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "glassBead-tc/audius-mcp-atris",
+      "stars": 5,
+      "license": null,
+      "signals": [
+        "search",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "hippone-labs/assetboard",
+      "stars": 5,
+      "license": "GPL-3.0",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "juneira/ruby_llm-code_mode",
+      "stars": 5,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "localtonet/McpNet",
+      "stars": 5,
+      "license": "Unlicense",
+      "signals": [
+        "gateway",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "mrconcol/claude-mcp-code-mode",
+      "stars": 5,
+      "license": "MIT",
+      "signals": [],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "nagarjun226/mistmind",
+      "stars": 5,
+      "license": null,
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "ni-c/freshrss-mcp",
+      "stars": 5,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "nxp-agentic-ai/mcp-core",
+      "stars": 5,
+      "license": "NOASSERTION",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "sergi039/obsidian-kanban-app",
+      "stars": 5,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "0x783kb/cti-aggregator-mcp",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "0xBreadguy/xbox-codemode",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "CleverCloud/mcp-simple-server",
+      "stars": 4,
+      "license": "NOASSERTION",
+      "signals": [
+        "search",
+        "policy"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "Dielldev/egant",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "ExaDev/agent-permissions",
+      "stars": 4,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "policy"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "FryMyCalamari/gamedev-mcp-hub",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "KyberNetwork/kyberswap-mcp",
+      "stars": 4,
+      "license": null,
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "Mas-AI-Official/mcp-switchboard",
+      "stars": 4,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway",
+        "observability"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "Satulalala/Codravity",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "search"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "agentfirsthq/jobtrawl",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "corrreia/dev-mcp",
+      "stars": 4,
+      "license": null,
+      "signals": [
+        "gateway",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "davlgd/clever-code-mode-mcp",
+      "stars": 4,
+      "license": null,
+      "signals": [
+        "policy"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "ennwise/mcp-aggregator",
+      "stars": 4,
+      "license": null,
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "eyaltoledano/tokencrunch",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "felixlheureux/neurond",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "jjgouveia/agent-context-bridge",
+      "stars": 4,
+      "license": "AGPL-3.0",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "jkoelker/posuer",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "keycardai/typescript-sdk",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "lidge-jun/agent-sync",
+      "stars": 4,
+      "license": null,
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "maciejb2k/open-banking-rails",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "mattmre/EVOKORE-MCP",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway",
+        "skills"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "musharna/data-aggregator-mcp",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "odiumuniverse/beadle",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "orubus-dev/OmniHub",
+      "stars": 4,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway",
+        "skills"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "sijita/nodify",
+      "stars": 4,
+      "license": null,
+      "signals": [
+        "sync",
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "tanaikech/nexus-mcp-extension",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "termau/binarylane-mcp-v2",
+      "stars": 4,
+      "license": null,
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "the-cloud-clockwork/agentibridge",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "urmzd/anycontext",
+      "stars": 4,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "vuguzum/mcp-aggregator",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "willwill85/Wechat-MCP",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "wynandw87/claude-code-perplexity-mcp",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "xiaero/codexhost-ui-designer-ardot",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills",
+        "observability"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "yeeyon/toolscript-mcp",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "zhivko-kocev/friday",
+      "stars": 4,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "policy"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "1472583698dwq/mcp_aggregator_manager",
+      "stars": 3,
+      "license": null,
+      "signals": [],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "AgentsOfMine/collector",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "AiAgentKarl/news-aggregator-mcp-server",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "Camreyn/Unreal-Insights-MCP-Hive",
+      "stars": 3,
+      "license": null,
+      "signals": [
+        "gateway",
+        "observability"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "FelixJiashengFu/paper-orchestra-studio",
+      "stars": 3,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "skills",
+        "observability"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "Gurara-nya/antigravity-codex-bridge",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "Mnstanchev/pi-codemode-kit",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "Rangow4562/omni-mcp-gateway",
+      "stars": 3,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway",
+        "skills",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "RealFoye/codex-antigravity-duet",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "SecretiveShell/MCP-allthetools",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "VishiATChoudhary/toolJev",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "Wenaixi/dsh-cfbridge",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "skills",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "XyrusCode/ai-sync",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills",
+        "policy"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "aakashH242/remote-mcp-adapter",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "ahmad-codex/workstream-mcp",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "ai-engineers-guild/apartment-hunter",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "amirkiarafiei/mcp-code-mode-example",
+      "stars": 3,
+      "license": null,
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "andrewgoodchild/min-mcp",
+      "stars": 3,
+      "license": "Apache-2.0",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "bidulelabs/garmin-codemode-mcp",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "builtbyaakash/yusetu",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "cexll/code-mode-mcp",
+      "stars": 3,
+      "license": null,
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "ceyhuncakir/baren",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "cleanedweb/cleanedweb-examples",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway",
+        "observability"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "comind-pro/comind-mcp",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "danhnguyen129/harness-sync",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "dimesv/arcgispro-codemode-mcp-server",
+      "stars": 3,
+      "license": null,
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "dspachos/openapi2mcp",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "iuliandita/codex-honcho",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "jiashengguo/zenstack-code-mode-mcp",
+      "stars": 3,
+      "license": null,
+      "signals": [],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "kachar/jev-tool-search",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "liamdmcgarrigle/agent-config-sync",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "lloyd-aloysius/mcp-gateway",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "gateway",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "lmccay/knox-mcp-proxy",
+      "stars": 3,
+      "license": "Apache-2.0",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "minovap/mcp-gateway",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "moosh3/mcp-agg",
+      "stars": 3,
+      "license": null,
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "oapicf/oag-mcp",
+      "stars": 3,
+      "license": "Apache-2.0",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "realAllenSong/ASMO",
+      "stars": 3,
+      "license": "AGPL-3.0",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "rnd-pro/agent-aggregator",
+      "stars": 3,
+      "license": null,
+      "signals": [
+        "gateway",
+        "policy"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "skilletmd/skillet",
+      "stars": 3,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "sontoriyama/mcp-code-mode",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "tntengineering/liftoff",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "virajsharma2000/v-mcp-aggregator-server",
+      "stars": 3,
+      "license": "GPL-3.0",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "aggregator"
+      ]
+    },
+    {
+      "name": "zekariasasaminew/copilot-codemode",
+      "stars": 3,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "AaronRoeF/obsidian-mcp",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "Alpha-30-creator/agent-sync",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "Buttergipfeli/goodnotes-reader-mcp",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "CodeIntegrity/dsh-semble",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "DIIIUA/ForgeMind",
+      "stars": 2,
+      "license": "GPL-3.0",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "DIIIUA/delphi-behavior-contracts",
+      "stars": 2,
+      "license": "NOASSERTION",
+      "signals": [
+        "skills",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "DarkMatter-999/Kymic",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "code mode",
+        "policy"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "DataRohit/Nexus",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "code mode",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "Figment-Foundry/GearCore",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "gateway",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "H4RR1SON/corellium-mcp",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "code mode",
+        "policy"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "ImStudium/imstudium",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "JoshuaShunk/Harbor",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "search"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "MokoYee/cc-switch-web",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "gateway"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "OpenChatGit/Destiny---Codex",
+      "stars": 2,
+      "license": "NOASSERTION",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "TrialAndErrorAI/attio-mcp",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "VibRev/bnx",
+      "stars": 2,
+      "license": "Apache-2.0",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "acoyfellow/jev-code-mode",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "code",
+        "search"
+      ]
+    },
+    {
+      "name": "aikunx/dsh-cloudflare-codemode",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "code mode",
+        "policy"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "ancs21/codemode-workers",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "code mode"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "arek-e/mcpx",
+      "stars": 2,
+      "license": "NOASSERTION",
+      "signals": [
+        "gateway",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "bochang999/windows-code-mode",
+      "stars": 2,
+      "license": null,
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "brianlopez-resmark/tool-search-mcp",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "cutlerbenjamin1-cmd/web-explorer",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "drissiOmar98/Spring-Ai-Playground",
+      "stars": 2,
+      "license": null,
+      "signals": [
+        "search",
+        "policy"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "epavanello/toolkien",
+      "stars": 2,
+      "license": "AGPL-3.0",
+      "signals": [
+        "search",
+        "code mode",
+        "policy",
+        "observability"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "gke-demos/kode-gopher",
+      "stars": 2,
+      "license": "Apache-2.0",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "harshkedia177/tessera-python",
+      "stars": 2,
+      "license": "Apache-2.0",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "jason5545/CopilotChat",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "javakam/AIConfigSync",
+      "stars": 2,
+      "license": null,
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "jmpijll/unifi-code-mode-mcp",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway",
+        "code mode"
+      ],
+      "cohorts": [
+        "code",
+        "search"
+      ]
+    },
+    {
+      "name": "knowledgestack/ks-mcp",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "koei-kaji/zk-utils",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "manojkanur/mcp-vs-code-mode",
+      "stars": 2,
+      "license": null,
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "maqinag/agent-doctor",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "observability"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "neostation/memory-mcp-proxy",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "samir-aitabbou/code-mode-bench",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "swimmwatch/dsh-tool-search",
+      "stars": 2,
+      "license": "Apache-2.0",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "t3ratech/t3rnel-agent-os",
+      "stars": 2,
+      "license": "GPL-3.0",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "thehumanworks/codemode-go",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "try-works/tool-mode",
+      "stars": 2,
+      "license": "Apache-2.0",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "visveshkhanna/Switchboard",
+      "stars": 2,
+      "license": "Apache-2.0",
+      "signals": [
+        "search",
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "voidmind-io/voidmcp",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "wallace921029/agent-nexus",
+      "stars": 2,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "32kda/java_code_model_mcp",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "7Xme/joplin-mcp-server",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "AI-ML-Community/Talk-August-19",
+      "stars": 1,
+      "license": "Apache-2.0",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "AIAnytime/mcp-is-bad",
+      "stars": 1,
+      "license": null,
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "Azizjouili/repo-intel-mcp",
+      "stars": 1,
+      "license": null,
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "BotHireAgent/BotHireMCPServer",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "DiegoT21/Code-Mode-MCP-",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "gateway"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "Edison-Watch/mcp-code-mode",
+      "stars": 1,
+      "license": "Apache-2.0",
+      "signals": [
+        "policy"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "Gauravp2104/search-index-mcp",
+      "stars": 1,
+      "license": null,
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "Jame0077/mcp-code-mode",
+      "stars": 1,
+      "license": null,
+      "signals": [],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "Kinvecta/the-memory-layer",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "LIghtJUNction/cae",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "Lphal/deepseek-tool-search",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "OLLAMA123/LipSync",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "PROWL-AI/prowl-skill",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "RezaAbangkuy/CraftLand-MCP",
+      "stars": 1,
+      "license": "Apache-2.0",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "SGudbrandsson/mcp-relay-kit",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "amikumar91/toolscope",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "armandaspatt/QuizForge",
+      "stars": 1,
+      "license": null,
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "bigknoxy/exa-cli",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "brunnojob/mcpatlas",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "policy"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "czhmartinez/agent-skills-sync",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "eclgo/facenest-mcp",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "fussraider/tool-search-tools-mcp",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "henomis/mcpfold",
+      "stars": 1,
+      "license": "Apache-2.0",
+      "signals": [
+        "search",
+        "code mode"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "hifriendbot/ailist-mcp",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "jaredtribe/agent-architecture-patterns",
+      "stars": 1,
+      "license": null,
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "jg8421/personal-memory-assistant",
+      "stars": 1,
+      "license": null,
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "jmpijll/unraid-code-mode-mcp",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "code mode"
+      ],
+      "cohorts": [
+        "code",
+        "search"
+      ]
+    },
+    {
+      "name": "lijin-durairaj-code-mode/mcp",
+      "stars": 1,
+      "license": null,
+      "signals": [],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "lmateti/burp-history-mcp",
+      "stars": 1,
+      "license": null,
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "mjaskolski/developer-toolkit-mcp",
+      "stars": 1,
+      "license": null,
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "okHadi/codex-opencode-sync",
+      "stars": 1,
+      "license": null,
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "olaservo/mcp-progressive-disclosure-evals",
+      "stars": 1,
+      "license": "Apache-2.0",
+      "signals": [
+        "search",
+        "skills"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "ovshj/houdini-codemode-mcp",
+      "stars": 1,
+      "license": null,
+      "signals": [
+        "code mode"
+      ],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "rezzminator/engine-sync",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "richmond218/mcp-server-bluesky",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "policy"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "rps321321/excalidraw-mcp-for-codex",
+      "stars": 1,
+      "license": null,
+      "signals": [
+        "sync"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "sametbrr/codeagent-sync",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "skills"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "steelshot/mcp-compendium",
+      "stars": 1,
+      "license": "AGPL-3.0",
+      "signals": [
+        "search",
+        "policy"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "stufently/bing-webmaster-ai-cli-mcp",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "tedburner/session-sync",
+      "stars": 1,
+      "license": null,
+      "signals": [],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "teta-pi/mcp",
+      "stars": 1,
+      "license": null,
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "tgkim-openerd/mcp-code-mode",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [],
+      "cohorts": [
+        "code"
+      ]
+    },
+    {
+      "name": "ustc-fyk/antigravity-codex-mcp",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "policy"
+      ],
+      "cohorts": [
+        "config"
+      ]
+    },
+    {
+      "name": "vnmoorthy/shadowbrain",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "sync",
+        "search",
+        "observability"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "wqzhellohhwy/codex-mcp-exposure-fix",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "yeyo11/mcp-code-mode-bench",
+      "stars": 1,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "code mode"
+      ],
+      "cohorts": [
+        "code",
+        "search"
+      ]
+    },
+    {
+      "name": "Abduljebar49/mcp-cost",
+      "stars": 0,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "LAKSPROVI/dsh-tool-search",
+      "stars": 0,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "Mornedusk/deepseek-search-mcp",
+      "stars": 0,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "Nailf13/mcp-tool-search",
+      "stars": 0,
+      "license": null,
+      "signals": [],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "NovoMCP/tool-search-eval",
+      "stars": 0,
+      "license": "NOASSERTION",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "PeachyTiki/ae-mcp-lk",
+      "stars": 0,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "Ranjithv280502/MCP-GATEWAY",
+      "stars": 0,
+      "license": null,
+      "signals": [
+        "search",
+        "gateway",
+        "observability"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "Skrutz-Z/mcp-tool-search",
+      "stars": 0,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "Sylvain-cjh/dsh-sticker-mcp",
+      "stars": 0,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "Youhai020616/vue-mcp",
+      "stars": 0,
+      "license": null,
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "aldisubarja/omnijournal-mcp",
+      "stars": 0,
+      "license": null,
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "azzindani/MCP_Tool_Search",
+      "stars": 0,
+      "license": null,
+      "signals": [],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "base-vn/mcp-tool-search",
+      "stars": 0,
+      "license": null,
+      "signals": [],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "chinghoi/cpa-plugin-tool-search-compat",
+      "stars": 0,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "ddoffy/mcp-tool-search",
+      "stars": 0,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "djm204/mcp-web",
+      "stars": 0,
+      "license": null,
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "dsouza-anush/mcp-tool-search",
+      "stars": 0,
+      "license": null,
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "ibmkevin/github-mcp-server",
+      "stars": 0,
+      "license": null,
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "marcelodmartini/week7-llm-ia-fintech-bilingual",
+      "stars": 0,
+      "license": null,
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "martinbeiro/tokenlite-mcp",
+      "stars": 0,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "mcpqt/mcpqt_tool_search",
+      "stars": 0,
+      "license": "AGPL-3.0",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "ncreighton/7ac89d24-mcp-servers-tools-search-and",
+      "stars": 0,
+      "license": null,
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "nishiura-procmo/google-seo-mcp",
+      "stars": 0,
+      "license": null,
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "salarwaleed/mcp-tool-search-lab",
+      "stars": 0,
+      "license": "MIT",
+      "signals": [],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "srogmann/McpToolsSdkBased",
+      "stars": 0,
+      "license": "Apache-2.0",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "tayier-ai/mcp-tool-search-engineering-case-study",
+      "stars": 0,
+      "license": "NOASSERTION",
+      "signals": [],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "tayier-ai/tool-search-codemode-mcp",
+      "stars": 0,
+      "license": "MIT",
+      "signals": [
+        "search",
+        "gateway"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    },
+    {
+      "name": "yashgix/mcp-search-cache",
+      "stars": 0,
+      "license": "MIT",
+      "signals": [
+        "search"
+      ],
+      "cohorts": [
+        "search"
+      ]
+    }
+  ]
+}

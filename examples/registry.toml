@@ -1,0 +1,16 @@
+# Only the listed files are eligible. Publication is a separate approval.
+[skills.release-notes]
+path = "skills/release-notes"
+group = "writing"
+tags = ["changelog", "release", "announcement"]
+
+[skills.service-health]
+path = "skills/service-health"
+group = "operations"
+files = ["references/checklist.md"]
+tags = ["on call", "incident", "diagnostics"]
+
+# Optional. Check the provider and tool names before an explicit plan --refresh.
+# [servers.learn]
+# url = "https://learn.microsoft.com/api/mcp"
+# tools = ["microsoft_docs_search"]
