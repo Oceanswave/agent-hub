@@ -1,6 +1,6 @@
 # Agent Hub
 
-**One MCP connection per agent.** Install a skill or register an MCP server in one supported client and the other clients can find it through Agent Hub. Each agent starts with four tools. Search results are short, and the agent opens a workflow or schema only when it needs it.
+**One MCP connection per agent.** Search across your installed skills and servers, ask the app that owns a tool to run it and get the result back in the requesting session. The private connection advertises five tools. The shared discovery endpoint advertises four. Neither lists the entire catalog at startup.
 
 [Quick start](#quick-start) · [Client setup](docs/clients.md) · [Operations](docs/operations.md) · [Security](SECURITY.md) · [Comparison of 79 projects](docs/comparison.md) · [Release notes](CHANGELOG.md) · [MIT](LICENSE)
 
@@ -8,6 +8,7 @@
 | --- | --- |
 | Local skill directories | Find and read a private skill, compare copies, and open supporting files through stdio. |
 | A client’s MCP configuration | See a connector’s name, owner, enabled state and any available method names. Credentials, commands and environment values stay with the owner. |
+| Another agent’s native connector | Request one method through `native_tool`. The owner reviews and runs it under existing permissions and can return a minimal result, decline or report failure. |
 | Explicitly reviewed local HTTPS routes | Call selected, credential-free read-only methods from another trusted local client. Changing the original definition pauses access. |
 | Published HTTP catalog | Search a reviewed snapshot, open a file, use a pinned provider, or compose reads with sandboxed JavaScript. Anyone who can reach the shared endpoint can read it. |
 
@@ -42,6 +43,12 @@ Merge each printed entry once into the appropriate client's settings. Use a loca
 2. In another registered agent ask **“Search Agent Hub for my new skill, then open its instructions.”**
 3. Edit the skill and repeat the search. The generation changes. Removing the folder retires the local result.
 4. Run `agent-hub changes` to inspect the most recent additions, changes and removals. Use `agent-hub doctor` for conflicts and omissions.
+
+### Ask another client to run a tool
+
+In a trusted private session, ask **“Use Agent Hub to ask Claude Code for the version reported by its example connector. Keep the original approval prompts and bring the result back here.”** Substitute one of your actual connectors.
+
+Search for the method, then pick an owner from `request_via`. The requester uses `native_tool` to submit the request and check its result. The owner receives a one-use review prompt, calls its own MCP if permitted, and returns the answer. The owner must participate and both connections need to stay open. On a Mac, the optional `--mac-review` setting can open the owner for review. See [private calls and approval flow](docs/private-calls.md) for a complete example and the limits on unattended execution.
 
 While a stdio connection is open, one elected process watches files and reconciles missed events. When all clients are closed, the next connection catches up. Run `agent-hub watch` in the foreground for continuous indexing without an attached agent. There is no scheduled job, network listener or remote query service in the local scanner.
 

@@ -103,6 +103,7 @@ async def test_changes_across_five_agent_layouts(tmp_path):
                 "open_item",
                 "call_tool",
                 "execute",
+                "native_tool",
             }
             assert not await c.list_resources()
             assert not (await call(c, "search", query="fixture"))["matches"]

@@ -276,6 +276,7 @@ async def test_two_agents_receive_live_changes_without_reconnecting(local, tmp_p
             "open_item",
             "call_tool",
             "execute",
+            "native_tool",
         }
         assert not await a.list_resources()
         index = await call(a, "search", query="new flow", source="Codex")

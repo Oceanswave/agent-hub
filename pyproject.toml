@@ -4,8 +4,8 @@ build-backend = "uv_build"
 
 [project]
 name = "agent-hub-mcp"
-version = "0.1.1"
-description = "Private, live discovery for agent skills and MCP servers, with a separate curated HTTP gateway"
+version = "0.2.0"
+description = "Private cross-client MCP calls and live skill discovery with a separate curated HTTP gateway"
 readme = "README.md"
 requires-python = ">=3.12,<3.14"
 license = "MIT"

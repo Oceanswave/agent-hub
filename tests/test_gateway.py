@@ -35,6 +35,12 @@ async def test_all_modes_and_compact_discovery(published, caplog):
     for mode, expected in names.items():
         async with Client(surface(mode, direct, store)) as c:
             assert {t.name for t in await c.list_tools()} == expected
+            private = await c.call_tool(
+                "native_tool",
+                {"action": "describe", "owner": "Codex", "connector": "connector:test"},
+                raise_on_error=False,
+            )
+            assert private.is_error
             if mode == "discover":
                 assert not await c.list_resources()
                 found = (
@@ -58,6 +64,7 @@ async def test_all_modes_and_compact_discovery(published, caplog):
                 for key, args in (
                     ("open_item", {"id": "connector:personal"}),
                     ("call_tool", {"name": "get_skill", "arguments": {}}),
+                    ("call_tool", {"name": "native_tool", "arguments": {}}),
                 ):
                     assert (await c.call_tool(key, args, raise_on_error=False)).is_error
             if mode == "direct":
@@ -130,7 +137,9 @@ async def test_code_search_and_read(published, worker):
             if mode != "single":
                 assert (
                     await c.call_tool(
-                        "execute", dict(args, tools=["unlisted"]), raise_on_error=False
+                        "execute",
+                        dict(args, tools=["native_tool"]),
+                        raise_on_error=False,
                     )
                 ).is_error
 

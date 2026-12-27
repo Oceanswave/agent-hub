@@ -3,6 +3,8 @@
 !requirements.txt
 !agenthub/
 !agenthub/*.py
+agenthub/native*.py
+agenthub/local.py
 !agenthub/site/
 !agenthub/site/index.html
 !agenthub/site/app.js
