@@ -85,21 +85,38 @@ def ensure_private(folder: Path):
 
 
 def read_bytes(path: Path, size=MAX_CONFIG, *, private=False):
-    fd = os.open(path, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK)
-    with os.fdopen(fd, "rb") as f:
-        s = os.fstat(fd)
-        if not stat.S_ISREG(s.st_mode) or s.st_size > size:
+    """Require a stable file. Reopen if an atomic refresh unlinked the old inode."""
+
+    def validate(info):
+        if not stat.S_ISREG(info.st_mode) or info.st_size > size:
             raise ValueError("Expected a size-bounded regular file")
         if private and (
-            s.st_uid != os.getuid() or s.st_mode & 0o077 or s.st_nlink != 1
+            info.st_uid != os.getuid() or info.st_mode & 0o077 or info.st_nlink > 1
         ):
             raise ValueError(
                 "Expected a private regular file owned by the current user"
             )
-        data = f.read(size + 1)
-        if len(data) > size or os.fstat(fd).st_mtime_ns != s.st_mtime_ns:
-            raise ValueError("File changed during read")
-        return data
+
+    for _ in range(3):
+        fd = os.open(path, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK)
+        with os.fdopen(fd, "rb") as f:
+            before = os.fstat(fd)
+            validate(before)
+            if not before.st_nlink:
+                continue
+            data = f.read(size + 1)
+            after = os.fstat(fd)
+            validate(after)
+            if not after.st_nlink:
+                continue
+            if (
+                len(data) != before.st_size
+                or before.st_size != after.st_size
+                or after.st_mtime_ns != before.st_mtime_ns
+            ):
+                raise ValueError("File changed during read")
+            return data
+    raise ValueError("File was repeatedly replaced during read")
 
 
 def private_json(path: Path, default=None):

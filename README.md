@@ -2,7 +2,7 @@
 
 **One MCP connection per agent.** Install a skill or register an MCP server in one supported client and the other clients can find it through Agent Hub. Each agent starts with four tools. Search results are short, and the agent opens a workflow or schema only when it needs it.
 
-[Quick start](#quick-start) · [Client setup](docs/clients.md) · [Operations](docs/operations.md) · [Security](SECURITY.md) · [Comparison of 79 projects](docs/comparison.md) · [MIT](LICENSE)
+[Quick start](#quick-start) · [Client setup](docs/clients.md) · [Operations](docs/operations.md) · [Security](SECURITY.md) · [Comparison of 79 projects](docs/comparison.md) · [Release notes](CHANGELOG.md) · [MIT](LICENSE)
 
 | Where the information lives | What another agent can do |
 | --- | --- |

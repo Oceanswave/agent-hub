@@ -15,6 +15,7 @@ The 79 entries below include adjacent projects, foundational tools and some impo
 | Question | Shipped behavior | How to check |
 | --- | --- | --- |
 | Can two clients see the same edit? | One elected local watcher, automatic takeover, changed-file caching and atomic generations. Malformed input keeps the last complete index of the same view. | [Live client tests](../tests/test_sync.py) |
+| Do edits flow from every supported primary layout to the other readers? | Exercise five independent MCP readers against five synthetic client layouts through add, edit, disable and removal. Check replacement during a read and reject an insecure replacement. | [Interop tests](../tests/test_interop.py) |
 | Can an old listing undo an exclusion? | Cache scope follows the selected sources. Matching client denials filter old method lists. A newer local catalog supersedes earlier entries. | [Selection tests](../tests/test_selection.py) |
 | Can an ordinary file edit expose a new account? | New servers begin as private native routes. Only a separately reviewed, credential-free HTTPS method can run through a local route. The client definition and upstream schema are rechecked before each call. | [Route tests](../tests/test_routes.py) |
 | How much does the client need to load? | Search advertises four tools, no bulk skills or resource list, six short results by default, source filters and a typo fallback. Compare five modes with `agent-hub context`. | [Context measurement](../agenthub/inspect_catalog.py) |
